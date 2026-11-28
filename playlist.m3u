@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-11-28 08:44:25
+# Last Update: 2026-11-28 17:18:24
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KyT4qSK8lJo/maxresdefault.jpg" group-title="台灣",【台灣地震監視】台灣地震監視
@@ -10,50 +10,122 @@ https://www.youtube.com/watch?v=OaOT7LBr0zQ
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HHNh7ZBrAgo/maxresdefault.jpg" group-title="台灣",【台視新聞】選舉特別報導全台投票最新
-https://www.youtube.com/watch?v=HHNh7ZBrAgo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aQewXf3W5ZQ/maxresdefault.jpg" group-title="台灣",【台視新聞】爭霸李四川開票
+https://www.youtube.com/watch?v=aQewXf3W5ZQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PF94-KK6GHM/maxresdefault.jpg" group-title="台灣",【台視新聞】爭霸蘇巧慧開票
+https://www.youtube.com/watch?v=PF94-KK6GHM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8xQkpsD3ZWc/maxresdefault.jpg" group-title="台灣",【台視新聞】決戰首都蔣萬安開票
+https://www.youtube.com/watch?v=8xQkpsD3ZWc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5wVgRs3CFfQ/maxresdefault.jpg" group-title="台灣",【台視新聞】決戰首都沈伯洋開票
+https://www.youtube.com/watch?v=5wVgRs3CFfQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/O5lKbfplHNs/maxresdefault.jpg" group-title="台灣",【台視新聞】九合一爭霸開票全紀錄特別報導
+https://www.youtube.com/watch?v=O5lKbfplHNs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台小時線上台湾
 https://www.youtube.com/watch?v=9iRAqBMakXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UP7iqTpee0o/maxresdefault.jpg" group-title="台灣",【中視新聞】九合一選舉投票日多位大咖一早現身投票
-https://www.youtube.com/watch?v=UP7iqTpee0o
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gG17ZNhvxS0/maxresdefault.jpg" group-title="台灣",【中視新聞】百里侯決戰九合一國民黨黨部最新現場
+https://www.youtube.com/watch?v=gG17ZNhvxS0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5pZ3o8hb9T8/maxresdefault.jpg" group-title="台灣",【中視新聞】九合一大選開票蔣萬安競選總部
+https://www.youtube.com/watch?v=5pZ3o8hb9T8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9bLXPH4Wh8M/maxresdefault.jpg" group-title="台灣",【中視新聞】百里侯爭霸決戰九合一開票看中視全程
+https://www.youtube.com/watch?v=9bLXPH4Wh8M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】頻道小時線上台湾
 https://www.youtube.com/watch?v=baDV1O5EBP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCnaIE_SAtM/maxresdefault.jpg" group-title="台灣",【中視新聞 HD】中視新聞頻道小時線上台湾
 https://www.youtube.com/watch?v=TCnaIE_SAtM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/raSWUoERRx8/maxresdefault.jpg" group-title="台灣",【華視新聞】九合一選舉即時開票實況
+https://www.youtube.com/watch?v=raSWUoERRx8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RkyilMp32a8/maxresdefault.jpg" group-title="台灣",【華視新聞】大選看華視開票特別報導
+https://www.youtube.com/watch?v=RkyilMp32a8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KMMHw8rllic/maxresdefault.jpg" group-title="台灣",【華視新聞】地震即時警報與監測降雨即時資訊華視公眾安全資訊觀測站
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】#LIVE: CTS News
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jfWs4aapZBY/maxresdefault.jpg" group-title="台灣",【民視新聞網】選前連續發文蔡康永一早現身投票直擊民視快新聞
-https://www.youtube.com/watch?v=jfWs4aapZBY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Tahn6aRNpqE/maxresdefault.jpg" group-title="台灣",【民視新聞網】九合一選舉蔡易餘赴嘉義保安宮投票民視快新聞
-https://www.youtube.com/watch?v=Tahn6aRNpqE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rOVzQQLD76Y/maxresdefault.jpg" group-title="台灣",【民視新聞網】九合一大選陳亭妃競總最新開票直擊民視快新聞
+https://www.youtube.com/watch?v=rOVzQQLD76Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YmDGYQAmBc4/maxresdefault.jpg" group-title="台灣",【民視新聞網】九合一大選鄭朝方最新開票直擊民視快新聞
+https://www.youtube.com/watch?v=YmDGYQAmBc4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OfxxAoeHJKg/maxresdefault.jpg" group-title="台灣",【民視新聞網】台中選戰夜未眠何欣純競選總部現場最新民視快新聞
+https://www.youtube.com/watch?v=OfxxAoeHJKg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uIQ-z8wcavQ/maxresdefault.jpg" group-title="台灣",【民視新聞網】九合一大選李四川最新開票直擊民視快新聞
+https://www.youtube.com/watch?v=uIQ-z8wcavQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-KmnPZ7p3bg/maxresdefault.jpg" group-title="台灣",【民視新聞網】九合一大選蔣萬安競總開票直擊民視快新聞
+https://www.youtube.com/watch?v=-KmnPZ7p3bg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6_9hNWM1zU0/maxresdefault.jpg" group-title="台灣",【公視新聞網】九合一選舉開票特別報導現場
+https://www.youtube.com/watch?v=6_9hNWM1zU0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映放光慈濟特別節目分版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛夜安新聞
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映放光慈濟特別節目分版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映大愛夜安新聞
 https://www.youtube.com/watch?v=QDxRJP-wfeI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TgYqhcIzrlo/maxresdefault.jpg" group-title="台灣",【鏡新聞】決戰百里侯鄭朝方競選總部現場
+https://www.youtube.com/watch?v=TgYqhcIzrlo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2aeektfkWjE/maxresdefault.jpg" group-title="台灣",【鏡新聞】決戰百里侯江啟臣競選總部現場
+https://www.youtube.com/watch?v=2aeektfkWjE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pPPnuSR9sRw/maxresdefault.jpg" group-title="台灣",【鏡新聞】決戰百里侯陳素月王美惠競總現場
+https://www.youtube.com/watch?v=pPPnuSR9sRw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UcgptwVZvHE/maxresdefault.jpg" group-title="台灣",【鏡新聞】決戰百里侯童子瑋競選總部現場
+https://www.youtube.com/watch?v=UcgptwVZvHE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6utMuAwIXkc/maxresdefault.jpg" group-title="台灣",【鏡新聞】決戰百里侯蘇巧慧競選總部現場
+https://www.youtube.com/watch?v=6utMuAwIXkc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/io3RvR8GkQY/maxresdefault.jpg" group-title="台灣",【東森新聞】蔣萬安搶先破萬票市長開票之夜總部現場
+https://www.youtube.com/watch?v=io3RvR8GkQY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wkocHevKqr8/maxresdefault.jpg" group-title="台灣",【東森新聞】沈伯洋開票暫落後競選總部氣氛緊繃小水滴泛淚現場最新
+https://www.youtube.com/watch?v=wkocHevKqr8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/akFQQr_nThQ/maxresdefault.jpg" group-title="台灣",【東森新聞】開票大選戰況分析張炤和
+https://www.youtube.com/watch?v=akFQQr_nThQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dXgdX7jZytI/maxresdefault.jpg" group-title="台灣",【東森新聞】開票東森小時不斷線張炤和陳瑩黃慧婷吳宇舒房業涵陳靜宜李作珩選戰即時分析
 https://www.youtube.com/watch?v=dXgdX7jZytI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】頻道小時台湾時間放送
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】頻道小時線上台湾時間放送
 https://www.youtube.com/watch?v=E0zhe2gkXBs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xrLbvS3Ex8/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】九合一直擊全台投票特別報導中天新聞
-https://www.youtube.com/watch?v=4xrLbvS3Ex8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6FS1iTbMaio/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】九合一大選各地投票現場直擊中天新聞
-https://www.youtube.com/watch?v=6FS1iTbMaio
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6R-4pByMrKA/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】決戰九合一最快開票特別報導中天新聞
+https://www.youtube.com/watch?v=6R-4pByMrKA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/G7qMtvpvwiQ/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】謝龍介競選總部現場開票最新中天電視
+https://www.youtube.com/watch?v=G7qMtvpvwiQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t9myD8FJkPk/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】張嘉郡競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=t9myD8FJkPk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XM2uJl1ZDw4/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】李四川競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=XM2uJl1ZDw4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6dBG_Dgp5ec/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】張善政競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=6dBG_Dgp5ec
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mTYS3vAs7IE/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】九合一大選各地開票直擊全紀錄不斷更新中天新聞
+https://www.youtube.com/watch?v=mTYS3vAs7IE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/skdAHI5Pxho/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】蔣萬安競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=skdAHI5Pxho
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vVIWsTjVVGM/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】柯志恩競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=vVIWsTjVVGM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8ukF2NjMp-o/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】江啟臣競選總部現場開票最新中天新聞
+https://www.youtube.com/watch?v=8ukF2NjMp-o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MZhMxKNtOnA/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視
 https://www.youtube.com/watch?v=MZhMxKNtOnA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】中天新聞小時新聞台湾放送中天電視
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RMXzgHOWeuE/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】決戰投票日九合一選舉全台現場直擊選戰焦點一次掌握新聞台
-https://www.youtube.com/watch?v=RMXzgHOWeuE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_5Cvd1EADz0/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】九合一選舉晚間六七點新聞最新開票總整理新聞台
+https://www.youtube.com/watch?v=_5Cvd1EADz0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/f81nIMTvs0A/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】九合一選舉開票現場直擊各地開票所候選人總部各黨中央最新動態新聞台
+https://www.youtube.com/watch?v=f81nIMTvs0A
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zGjhnaqCN28/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】開票最快緊盯六都勝負揭曉全台政治版圖決戰九合一爭鋒開票特別報導新聞台
+https://www.youtube.com/watch?v=zGjhnaqCN28
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/54D0n4-JjZE/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】最準開票六都誰贏全台哪裡翻盤決戰九合一大解盤新聞
+https://www.youtube.com/watch?v=54D0n4-JjZE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】網路獨家新聞小時台湾世界中時間配信中台
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】新聞台小時台湾世界中時間配信中
 https://www.youtube.com/watch?v=2mCSYvcfhtc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0an9taQ7OYM/maxresdefault.jpg" group-title="台灣",【TVBS財經】財經小時台湾世界中時間配信中財經財經鈔能力金臨天下全球股市線上
+https://www.youtube.com/watch?v=0an9taQ7OYM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LES2MC7tOTM/maxresdefault.jpg" group-title="台灣",【寰宇新聞】台南雙都直擊即時票數藍綠激戰誰能勝出
+https://www.youtube.com/watch?v=LES2MC7tOTM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bUjyYkNKNy0/maxresdefault.jpg" group-title="台灣",【寰宇新聞】李四川激戰蘇巧慧誰能奪下全台最大票倉
+https://www.youtube.com/watch?v=bUjyYkNKNy0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E9JBoxIlCeY/maxresdefault.jpg" group-title="台灣",【寰宇新聞】蔣萬安開票氣勢如虹領先逾萬票支持者狂喊凍蒜嗨翻
+https://www.youtube.com/watch?v=E9JBoxIlCeY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2GnP4kXENRI/maxresdefault.jpg" group-title="台灣",【寰宇新聞】沈伯洋開票一路落後北平東路氣氛降到冰點小水滴心碎泛淚雙手合十
+https://www.youtube.com/watch?v=2GnP4kXENRI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/I7lWAMxYNzo/maxresdefault.jpg" group-title="台灣",【寰宇新聞】全台最新票數六都市長選戰各縣市開票動態
+https://www.youtube.com/watch?v=I7lWAMxYNzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y8eZYHy8BDc/maxresdefault.jpg" group-title="台灣",【寰宇新聞】川普關稅大刀又來了調查最快本周公布台
 https://www.youtube.com/watch?v=Y8eZYHy8BDc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w87VGpgd90U/maxresdefault.jpg" group-title="台灣",【寰宇新聞】台灣台小時台湾時間配信中
@@ -62,14 +134,38 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇新聞台小時線上台湾時間配信中
 https://www.youtube.com/watch?v=LqIMxdJiztU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QHmcXpOgNhY/maxresdefault.jpg" group-title="台灣",【udn video】九合一大選開票鎖定
+https://www.youtube.com/watch?v=QHmcXpOgNhY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/N-gb1nXXzKk/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】新竹市長連任戰見真章高虹安競總開票夜全紀錄
+https://www.youtube.com/watch?v=N-gb1nXXzKk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w2KSUwChmJ8/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】會變天嗎蘇巧慧競總今晚等待開票結果
+https://www.youtube.com/watch?v=w2KSUwChmJ8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9YJPIgJ4lrY/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】蔣萬安拚連任結果出爐北市府長期戰開票夜現場
+https://www.youtube.com/watch?v=9YJPIgJ4lrY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dZ6M7xhKRAI/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】洋流能否攻進首都沈伯洋陣營開票之夜全程
+https://www.youtube.com/watch?v=dZ6M7xhKRAI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NLXV9O--q1Q/maxresdefault.jpg" group-title="台灣",【新唐人亞太電視台】台灣九合一選舉開票之夜看懂台灣戰略新局明居正宋國誠吳嘉隆郭育仁桑普劉玉皙特別節目新聞大破解
+https://www.youtube.com/watch?v=NLXV9O--q1Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太電視台】新唐人小時
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ljcseet8fkE/maxresdefault.jpg" group-title="台灣",【原視新聞網 TITV News】原視九合一選戰特別報導
+https://www.youtube.com/watch?v=Ljcseet8fkE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FlXY8kCfw4E/maxresdefault.jpg" group-title="台灣",【東森財經股市】開票大選戰況分析劉寶傑張予馨
+https://www.youtube.com/watch?v=FlXY8kCfw4E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1I2iq41Akmo/maxresdefault.jpg" group-title="台灣",【東森財經股市】東森財經新聞小時線上台湾金融
 https://www.youtube.com/watch?v=1I2iq41Akmo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AEBeWMM1atA/maxresdefault.jpg" group-title="台灣",【東森財經股市】小時台湾金融時間放送
 https://www.youtube.com/watch?v=AEBeWMM1atA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yAUQQ0DhPxI/maxresdefault.jpg" group-title="台灣",【寰宇財經新聞】寰宇新聞財經台小時線上台湾時間配信中
 https://www.youtube.com/watch?v=yAUQQ0DhPxI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EAmfGbXltwk/maxresdefault.jpg" group-title="台灣",【非凡電視】爭霸蘇巧慧開票
+https://www.youtube.com/watch?v=EAmfGbXltwk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qJq4BKRnGN8/maxresdefault.jpg" group-title="台灣",【非凡電視】爭霸李四川開票
+https://www.youtube.com/watch?v=qJq4BKRnGN8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7-vGS6GpdwQ/maxresdefault.jpg" group-title="台灣",【非凡電視】決戰首都蔣萬安開票
+https://www.youtube.com/watch?v=7-vGS6GpdwQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fnHtHWfjqI0/maxresdefault.jpg" group-title="台灣",【非凡電視】決戰首都沈伯洋開票
+https://www.youtube.com/watch?v=fnHtHWfjqI0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】USTV非凡電視
 https://www.youtube.com/watch?v=wAUx3pywTt8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eA6Aczd3FZM/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡財經節目新聞小時台股盤中即時分析股市現場全球財經世界報導
@@ -82,6 +178,8 @@ https://www.youtube.com/watch?v=GVQRQA1gnic
 https://www.youtube.com/watch?v=fMbq8IaIDxk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X-HTZdV960U/maxresdefault.jpg" group-title="台灣",【LIVE NOW】全球新闻热点时事点评深度报道纪录片电视剧等
 https://www.youtube.com/watch?v=X-HTZdV960U
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MqbyUhB5SsI/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】鳳凰全球直擊台灣九合一地方選舉今晚開票藍綠白縣市版圖角力前哨戰打響現場連線直擊開票實況邱毅王尚智何亮亮點評鳳凰衛視台灣九合一
+https://www.youtube.com/watch?v=MqbyUhB5SsI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】選前倒數衝刺國民黨雙北部署重兵造勢桑切斯警告極右翼上台將致西班牙倒退菲律賓副總統莎拉稱絕不會主動辭職小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5H0bJf3gcH8/maxresdefault.jpg" group-title="綜藝",【大陸尋奇】跨越五千年的歷史遺跡尋遍大陸各地奇風異俗人文軼事小時不斷電
@@ -116,12 +214,20 @@ https://www.youtube.com/watch?v=v8MUGB4vst8
 https://www.youtube.com/watch?v=cimbpAZUjzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FGOly8QyNfc/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】蔣萬安搶先破萬票市長開票之夜總部現場
+https://www.youtube.com/watch?v=FGOly8QyNfc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zp81I0qNo2E/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】沈伯洋開票暫落後競選總部氣氛緊繃小水滴泛淚現場最新
+https://www.youtube.com/watch?v=zp81I0qNo2E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Rc_bECXcuCU/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】開票大選戰況分析張炤和
+https://www.youtube.com/watch?v=Rc_bECXcuCU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xz5nXSzKQLI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台中美食篇不間斷
 https://www.youtube.com/watch?v=Xz5nXSzKQLI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yInGNjLYFjI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】美食篇不間斷
 https://www.youtube.com/watch?v=yInGNjLYFjI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RSDeRBjBn-o/maxresdefault.jpg" group-title="綜藝",【緯來新聞網】緯來新聞準時上桌最新娛樂熱搜一網打盡
+https://www.youtube.com/watch?v=RSDeRBjBn-o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-rleEnGt__s/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】Vibing with K-P
 https://www.youtube.com/watch?v=-rleEnGt__s
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OxQQsIvJTTU/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】KBS KOREA On-Ai
@@ -204,6 +310,8 @@ https://www.youtube.com/watch?v=W_zIY4hPXXg
 https://www.youtube.com/watch?v=1ErR9tMU9b8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/h3A3Yo2GGiU/maxresdefault.jpg" group-title="影劇",【龍華電視】全是套路看三國梟雄如何演出天下爾虞我詐巔峰對決
 https://www.youtube.com/watch?v=h3A3Yo2GGiU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KEcZPN191co/maxresdefault.jpg" group-title="影劇",【精选大剧】燕门枭雄军阀当道日军压境杨烁蒙冤入狱机缘习得燕门神功携手于震惩贪官斗恶警侠骨担起家国大义杨烁于震
+https://www.youtube.com/watch?v=KEcZPN191co
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0qRmNE-WWHo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线
 https://www.youtube.com/watch?v=0qRmNE-WWHo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uuxP8pEyKDw/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
@@ -324,10 +432,16 @@ https://www.youtube.com/watch?v=L6TahEYpZqo
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aOx9BGNLrd8/maxresdefault.jpg" group-title="體育",【MAX籃球聯盟】衛浴祥安水產
-https://www.youtube.com/watch?v=aOx9BGNLrd8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/RqmY_ku2pxs/maxresdefault.jpg" group-title="體育",【MAX籃球聯盟】野豬騎士
-https://www.youtube.com/watch?v=RqmY_ku2pxs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qxn9oDXjib4/maxresdefault.jpg" group-title="體育",【緯來體育台】企業聯盟總年度冠軍賽冠軍賽台積電聯發科
+https://www.youtube.com/watch?v=qxn9oDXjib4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MHK5AW3-Xa4/maxresdefault.jpg" group-title="體育",【P LEAGUE+】Yankey ARK VS T
+https://www.youtube.com/watch?v=MHK5AW3-Xa4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5217rtrGwF4/maxresdefault.jpg" group-title="體育",【P LEAGUE+】洋基工程方舟璞園領航猿
+https://www.youtube.com/watch?v=5217rtrGwF4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6CKdbbP-f18/maxresdefault.jpg" group-title="體育",【MAX籃球聯盟】宜謙工程猴子進化數位通訊河馬先生
+https://www.youtube.com/watch?v=6CKdbbP-f18
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wj7gk0Uyf_8/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽打鐵弟兄鑄慕室內設計
+https://www.youtube.com/watch?v=wj7gk0Uyf_8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w6FT1c6P7hQ/maxresdefault.jpg" group-title="體育",【WCW】LIVE: WCW Watch
 https://www.youtube.com/watch?v=w6FT1c6P7hQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6pRXvg8R0x4/maxresdefault.jpg" group-title="體育",【WWE】Best of Survivo
@@ -428,18 +542,26 @@ https://www.youtube.com/watch?v=WNziNKf7j6s
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NkL1jbwfbNk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】王语晨在人间凑数的日子年度定制公演
+https://www.youtube.com/watch?v=NkL1jbwfbNk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bM6z_JWtxsY/maxresdefault.jpg" group-title="音樂",【MEET48 Global】新芽之契周年庆特别公演成都巡演
+https://www.youtube.com/watch?v=bM6z_JWtxsY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hV4yB41XYCU/maxresdefault.jpg" group-title="音樂",【MEET48 Global】我的太阳第三十三场
+https://www.youtube.com/watch?v=hV4yB41XYCU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bhI5odfQ-bw/maxresdefault.jpg" group-title="音樂",【MEET48 Global】杨晔季度公演
+https://www.youtube.com/watch?v=bhI5odfQ-bw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CrazXRk6PMk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】雾屿微光朱虹蓉主题生日公演
+https://www.youtube.com/watch?v=CrazXRk6PMk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/b3xUiek7itk/maxresdefault.jpg" group-title="國際",【日テレNEWS】木原官房長官拉致現場視察政治日
-https://www.youtube.com/watch?v=b3xUiek7itk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CI6GytK4QMM/maxresdefault.jpg" group-title="國際",【日テレNEWS】大統領和平向欧州全域軍事侵攻停止求大統領会談国際日
-https://www.youtube.com/watch?v=CI6GytK4QMM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/p2YAR633yzI/maxresdefault.jpg" group-title="國際",【日テレNEWS】関文科相問責決議案否決受高市首相本人説明責任果政治日
-https://www.youtube.com/watch?v=p2YAR633yzI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wFCXkVLyQr4/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=wFCXkVLyQr4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VU7667cR5fI/maxresdefault.jpg" group-title="國際",【日テレNEWS】日本三名瀑袋田滝茨城県久慈郡大子町日
-https://www.youtube.com/watch?v=VU7667cR5fI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kLA4P49poEE/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=kLA4P49poEE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/DAj5uBn3I-Y/maxresdefault.jpg" group-title="國際",【日テレNEWS】米空軍侵入戦略人事機密性高情報影響受可能性通信国際日
+https://www.youtube.com/watch?v=DAj5uBn3I-Y
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vBizBEU2xQ8/maxresdefault.jpg" group-title="國際",【日テレNEWS】木原官房長官高市内閣拉致問題解決強調福井県国民集会出席地村夫妻拉致現場視察政治日
+https://www.youtube.com/watch?v=vBizBEU2xQ8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dUp0s1So-qE/maxresdefault.jpg" group-title="國際",【日テレNEWS】日本三名瀑袋田滝茨城県久慈郡大子町日
+https://www.youtube.com/watch?v=dUp0s1So-qE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OLcE4yQW-5g/maxresdefault.jpg" group-title="國際",【日テレNEWS】那覇空港日
 https://www.youtube.com/watch?v=OLcE4yQW-5g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
@@ -460,8 +582,8 @@ https://www.youtube.com/watch?v=s2CxZ7N25i0
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oNfSvyLuVAU/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】昼最新情報月日
-https://www.youtube.com/watch?v=oNfSvyLuVAU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g08_T4loJ_I/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】夜最新情報月日
+https://www.youtube.com/watch?v=g08_T4loJ_I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子
 https://www.youtube.com/watch?v=u7kCTaCX_J4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dYpspgeXSaQ/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
@@ -470,8 +592,8 @@ https://www.youtube.com/watch?v=dYpspgeXSaQ
 https://www.youtube.com/watch?v=Anr15FA9OCI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2f9NOSw-FqM/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
 https://www.youtube.com/watch?v=2f9NOSw-FqM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/d382LjsCQkI/maxresdefault.jpg" group-title="國際",【YTN】미국이 막은 블랙웰, 중국에
-https://www.youtube.com/watch?v=d382LjsCQkI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cSe0PC02YRU/maxresdefault.jpg" group-title="國際",【YTN】미국 해상 봉쇄에 정면 도전
+https://www.youtube.com/watch?v=cSe0PC02YRU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KV7Hq7k41wI/maxresdefault.jpg" group-title="國際",【YTN】유럽까지 집어삼키려는 전쟁
 https://www.youtube.com/watch?v=KV7Hq7k41wI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FrkYRf7yaOc/maxresdefault.jpg" group-title="國際",【YTN】전 세계 때리려다 제 발등
@@ -480,44 +602,54 @@ https://www.youtube.com/watch?v=FrkYRf7yaOc
 https://www.youtube.com/watch?v=RkWkmN5nWm0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aDfL7mHQ7jQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'김정은 추가 방중설'에 국
-https://www.youtube.com/watch?v=aDfL7mHQ7jQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bdjwp0Q3YO8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】靑 '시진핑, 김정은 방중
-https://www.youtube.com/watch?v=Bdjwp0Q3YO8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0PdbkLkA53o/maxresdefault.jpg" group-title="國際",【연합뉴스TV】최민희 '당원권 정지 2년'
-https://www.youtube.com/watch?v=0PdbkLkA53o
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HAeyL_tb8Qo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"너무 커서 밀반입 어렵다"
+https://www.youtube.com/watch?v=HAeyL_tb8Qo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ng7iziLskPI/maxresdefault.jpg" group-title="國際",【연합뉴스TV】찬바람에 체감온도 '뚝'…주
+https://www.youtube.com/watch?v=Ng7iziLskPI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HYcAvg_Lvpk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】하루 만에 기온 7도 이상
 https://www.youtube.com/watch?v=HYcAvg_Lvpk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OvNRvySGYok/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"너무 커서 밀반입 어렵다"
-https://www.youtube.com/watch?v=OvNRvySGYok
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pkfwmjcT450/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "곡괭이산 반드시 타
-https://www.youtube.com/watch?v=pkfwmjcT450
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0M13D4tL_18/maxresdefault.jpg" group-title="國際",【JTBC News】'최민희 중징계'에 친청계
-https://www.youtube.com/watch?v=0M13D4tL_18
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7e9sc7w0WZc/maxresdefault.jpg" group-title="國際",【JTBC News】김건희 직접 샀다던 '노란색
-https://www.youtube.com/watch?v=7e9sc7w0WZc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fxhsOjJ_beA/maxresdefault.jpg" group-title="國際",【JTBC News】"난 마이너스인데 성과급 잔
-https://www.youtube.com/watch?v=fxhsOjJ_beA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/r0_26l-Qq9E/maxresdefault.jpg" group-title="國際",【JTBC News】중국 시설에 '최첨단 칩'
+https://www.youtube.com/watch?v=r0_26l-Qq9E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dOY-OAV58G0/maxresdefault.jpg" group-title="國際",【JTBC News】이재명 대통령, '강릉 지하
+https://www.youtube.com/watch?v=dOY-OAV58G0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wVezeCckSRU/maxresdefault.jpg" group-title="國際",【JTBC News】이재명 대통령, 강릉 주문진
+https://www.youtube.com/watch?v=wVezeCckSRU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:
 https://www.youtube.com/watch?v=-PWMxjBgr0k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mutbiQwrE60/maxresdefault.jpg" group-title="國際",【歡樂APM】每周更新唔好俾佢停愛回家小時馬拉松愛回家之開心速遞劉丹呂慧儀單立文滕麗名周嘉洛
 https://www.youtube.com/watch?v=mutbiQwrE60
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TNM9z9E_YAg/maxresdefault.jpg" group-title="政論",【台灣ON AIR】九合一選舉投票日直擊藍綠白大咖及候選人投票
-https://www.youtube.com/watch?v=TNM9z9E_YAg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SoY0Qek6sFk/maxresdefault.jpg" group-title="政論",【壹電視NEXT TV】九合一大選壹電視主播叢慧芸直擊勝負關鍵時刻
+https://www.youtube.com/watch?v=SoY0Qek6sFk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yHR91uf3Ak4/maxresdefault.jpg" group-title="政論",【台灣ON AIR】九合一開票國民黨競總現場最新狀況
+https://www.youtube.com/watch?v=yHR91uf3Ak4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/H6ORjexDz20/maxresdefault.jpg" group-title="政論",【台灣ON AIR】九合一大選開票最新票數三立新聞帶你掌握
+https://www.youtube.com/watch?v=H6ORjexDz20
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Yk-PtQkIzI8/maxresdefault.jpg" group-title="政論",【台灣ON AIR】九合一開票民進黨競總現場最新狀況
+https://www.youtube.com/watch?v=Yk-PtQkIzI8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VAuNp-2JfeQ/maxresdefault.jpg" group-title="政論",【台灣ON AIR】選戰特別報導投開票全紀錄
 https://www.youtube.com/watch?v=VAuNp-2JfeQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Mb2WJohLmmU/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】九合一大選決戰開票夜全台開票即時追蹤深度解析
+https://www.youtube.com/watch?v=Mb2WJohLmmU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eEvMO8zGIeI/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞
 https://www.youtube.com/watch?v=eEvMO8zGIeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zffrI8z9Ymo/maxresdefault.jpg" group-title="政論",【94要客訴】沈伯洋蘇巧慧陸續現身投票全台投開票所最新實況三立新聞網
-https://www.youtube.com/watch?v=zffrI8z9Ymo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OgJznYqLbrs/maxresdefault.jpg" group-title="政論",【94要客訴】九合一選舉投票日直擊藍綠白大咖及候選人投票三立新聞網
-https://www.youtube.com/watch?v=OgJznYqLbrs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-DzDY9K-5uE/maxresdefault.jpg" group-title="政論",【民視讚夯】九合一大選看民視各地投票現場直擊即時開票戰況分析
+https://www.youtube.com/watch?v=-DzDY9K-5uE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
+https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/37Wrjqo2kvk/maxresdefault.jpg" group-title="政論",【94要客訴】市投票率達洋流效應能撼動全台選情小水滴聚集沈伯洋競總緊盯開票三立新聞網
+https://www.youtube.com/watch?v=37Wrjqo2kvk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YcmW2XHZZws/maxresdefault.jpg" group-title="政論",【94要客訴】九合一開票國民黨競總現場最新狀況三立新聞網
+https://www.youtube.com/watch?v=YcmW2XHZZws
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/B1y2V2fJ54M/maxresdefault.jpg" group-title="政論",【94要客訴】九合一大選開票最新票數三立新聞帶你掌握
+https://www.youtube.com/watch?v=B1y2V2fJ54M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/x01EXhgSjvI/maxresdefault.jpg" group-title="政論",【94要客訴】九合一開票民進黨競總現場最新狀況三立新聞網
+https://www.youtube.com/watch?v=x01EXhgSjvI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QWMgO9PlLKs/maxresdefault.jpg" group-title="政論",【94要客訴】選戰特別報導投開票全紀錄三立新聞網
 https://www.youtube.com/watch?v=QWMgO9PlLKs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版放送三立新聞網
@@ -526,14 +658,48 @@ https://www.youtube.com/watch?v=XYSkOnlFads
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jzCjUH6TU-A/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】九合一直擊全台投票特別報導
-https://www.youtube.com/watch?v=jzCjUH6TU-A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uZa0mMuiF2c/maxresdefault.jpg" group-title="政論",【中時新聞網】九合一選舉投票日多位大咖一早現身投票
-https://www.youtube.com/watch?v=uZa0mMuiF2c
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xK24pk9y_T4/maxresdefault.jpg" group-title="政論",【中天深喉嚨】九合一大選各地投票現場直擊
-https://www.youtube.com/watch?v=xK24pk9y_T4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BN9SmYfjmHQ/maxresdefault.jpg" group-title="政論",【新聞龍捲風】九合一大選各地投票現場直擊
-https://www.youtube.com/watch?v=BN9SmYfjmHQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Wf1x0eydAbQ/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】張善政競選總部現場開票最新
+https://www.youtube.com/watch?v=Wf1x0eydAbQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SDy-PXfIDMs/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】決戰九合一最快開票特別報導
+https://www.youtube.com/watch?v=SDy-PXfIDMs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ltrE6WbyKC8/maxresdefault.jpg" group-title="政論",【新聞大白話】九合一大選決戰開票夜全台開票即時追蹤深度解析
+https://www.youtube.com/watch?v=ltrE6WbyKC8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4avUL1yL5lw/maxresdefault.jpg" group-title="政論",【國民大會】九合一總成績單蔣萬安穩定領先沈伯洋九合一大選決戰開票夜全台開票即時追蹤深度解析
+https://www.youtube.com/watch?v=4avUL1yL5lw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/faMiWiibM48/maxresdefault.jpg" group-title="政論",【中時新聞網】九合一大選開票沈伯洋競選總部
+https://www.youtube.com/watch?v=faMiWiibM48
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ijJe7YTGvuU/maxresdefault.jpg" group-title="政論",【中時新聞網】百里侯決戰九合一國民黨黨部最新現場
+https://www.youtube.com/watch?v=ijJe7YTGvuU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pr3SO7J_LXw/maxresdefault.jpg" group-title="政論",【中時新聞網】九合一大選開票李四川競選總部
+https://www.youtube.com/watch?v=pr3SO7J_LXw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6oOSTYB3hGE/maxresdefault.jpg" group-title="政論",【中時新聞網】九合一大選開票蔣萬安競選總部
+https://www.youtube.com/watch?v=6oOSTYB3hGE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z8RG0gW2Okg/maxresdefault.jpg" group-title="政論",【中時新聞網】九合一大選即時全紀錄開票看
+https://www.youtube.com/watch?v=Z8RG0gW2Okg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0169KP0WcU8/maxresdefault.jpg" group-title="政論",【中天深喉嚨】張嘉郡競選總部現場開票最新
+https://www.youtube.com/watch?v=0169KP0WcU8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0o10Aj17_iU/maxresdefault.jpg" group-title="政論",【中天深喉嚨】九合一大選各地開票直擊全紀錄不斷更新
+https://www.youtube.com/watch?v=0o10Aj17_iU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Rzr-twZZkNk/maxresdefault.jpg" group-title="政論",【中天深喉嚨】江啟臣競選總部現場開票最新
+https://www.youtube.com/watch?v=Rzr-twZZkNk
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xuXqCzHK8_k/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現完整版網友問答個烏山頭水庫的太陽能一個核三廠民進黨不要核電卻要光電水郭正亮頻道
+https://www.youtube.com/watch?v=xuXqCzHK8_k
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2QcJ35WIE78/maxresdefault.jpg" group-title="政論",【57爆新聞】蔣萬安搶先破萬票市長開票之夜總部現場
+https://www.youtube.com/watch?v=2QcJ35WIE78
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rQ2ZBKIG5BU/maxresdefault.jpg" group-title="政論",【57爆新聞】沈伯洋開票暫落後競選總部氣氛緊繃小水滴泛淚現場最新
+https://www.youtube.com/watch?v=rQ2ZBKIG5BU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FyDsir1nx-Q/maxresdefault.jpg" group-title="政論",【朱學恒的萬事通事務所】Puma Shen Drew
+https://www.youtube.com/watch?v=FyDsir1nx-Q
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FhyEqU0kwOU/maxresdefault.jpg" group-title="政論",【新聞龍捲風】九合一大選各地開票直擊全紀錄不斷更新
+https://www.youtube.com/watch?v=FhyEqU0kwOU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t6CyW5aDw8I/maxresdefault.jpg" group-title="政論",【頭條開講】李四川競選總部現場開票最新
+https://www.youtube.com/watch?v=t6CyW5aDw8I
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/87OZkYOzTrA/maxresdefault.jpg" group-title="政論",【頭條開講】蔣萬安競選總部現場開票最新
+https://www.youtube.com/watch?v=87OZkYOzTrA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VpiRH-_nBFs/maxresdefault.jpg" group-title="政論",【頭條開講】柯志恩競選總部現場開票最新
+https://www.youtube.com/watch?v=VpiRH-_nBFs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動九合一大選即時開票蔣萬安票數領先支持者狂歡呼陳玉珍自行宣布當選金門縣長新聞大白話國民大會國民開小會
+https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=3RRR02WOoSY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sf4hldG1AVM/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
@@ -738,12 +904,12 @@ https://www.youtube.com/watch?v=gHBwgnzaBKg
 https://www.youtube.com/watch?v=aGOFDlySzoQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2KDE860OW_A/maxresdefault.jpg" group-title="風景",【雪霸國家公園 Shei-Pa National Park】雪霸國家公園雪見遊憩區小時
 https://www.youtube.com/watch?v=2KDE860OW_A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nUyZLRo5Ca4/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】梨山賓館梨山
-https://www.youtube.com/watch?v=nUyZLRo5Ca4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4-1Nsq44G28/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】櫻緣丘桜園丘
-https://www.youtube.com/watch?v=4-1Nsq44G28
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kb-LpiyWYUY/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】攬勝樓攬勝樓
-https://www.youtube.com/watch?v=kb-LpiyWYUY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sYq0NMfJnoE/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】攬勝樓攬勝樓
+https://www.youtube.com/watch?v=sYq0NMfJnoE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uobXpr7713c/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】櫻緣丘桜園丘
+https://www.youtube.com/watch?v=uobXpr7713c
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvPpBs_iRhA/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】梨山賓館梨山
+https://www.youtube.com/watch?v=hvPpBs_iRhA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vTDmOvNLm1w/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】虎山巖金針花全景看見台灣
 https://www.youtube.com/watch?v=vTDmOvNLm1w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/L9y1pwGktQg/maxresdefault.jpg" group-title="風景",【交通部觀光署 參山風管處】峨眉湖黃花風鈴木細茅埔吊橋峨眉湖多功能廣場彌勒大佛黃花風鈴木即時花況即時花況
@@ -766,8 +932,6 @@ https://www.youtube.com/watch?v=Nz9-_x5ecWc
 https://www.youtube.com/watch?v=2lVMTs_Fj0M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BiBNiJAW3dY/maxresdefault.jpg" group-title="風景",【台灣即時影像監視器】合歡山武嶺附近區域合歡山昆陽停車場合歡山遊客服務中心仁愛鄉小風口合歡山管理站
 https://www.youtube.com/watch?v=BiBNiJAW3dY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ABseMP_uLcc/maxresdefault.jpg" group-title="風景",【Amos YANG】台灣彰化溪湖即時天氣影像
-https://www.youtube.com/watch?v=ABseMP_uLcc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KBgrrTdsOfY/maxresdefault.jpg" group-title="風景",【Amos YANG】彰化溪湖颱風薔琵即時天氣影像
 https://www.youtube.com/watch?v=KBgrrTdsOfY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/K25ISlukXxg/maxresdefault.jpg" group-title="風景",【Amos YANG】台灣彰化溪湖東面即時天氣影像

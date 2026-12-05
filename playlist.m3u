@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-04 19:34:23
+# Last Update: 2026-12-05 02:12:14
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KyT4qSK8lJo/maxresdefault.jpg" group-title="台灣",【台灣地震監視】台灣地震監視
@@ -22,9 +22,9 @@ https://www.youtube.com/watch?v=KMMHw8rllic
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛劇幸福的起點
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛早安新聞
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映好戲成雙幸福的青鳥
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映大愛早安新聞
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -106,10 +106,6 @@ https://www.youtube.com/watch?v=v8MUGB4vst8
 https://www.youtube.com/watch?v=cimbpAZUjzw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ih7zDneBe54/maxresdefault.jpg" group-title="綜藝",【204檔案】檔案會員問辣的
-https://www.youtube.com/watch?v=Ih7zDneBe54
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ROCk2Vj53Y/maxresdefault.jpg" group-title="綜藝",【關鍵時刻】比特幣崩盤恐遭破解兆化為烏有白宮偕大龍頭發末日密碼警告
-https://www.youtube.com/watch?v=1ROCk2Vj53Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xz5nXSzKQLI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台中美食篇不間斷
@@ -140,8 +136,6 @@ https://www.youtube.com/watch?v=qVm9WTxK3Xc
 https://www.youtube.com/watch?v=cudUOkO_hbo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qZ1sr-gvc54/maxresdefault.jpg" group-title="影劇",【中視經典戲劇】十里桃林三生約三世情緣永相隨小時不間斷經典戲劇看中視
 https://www.youtube.com/watch?v=qZ1sr-gvc54
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Zn_nwouK0pQ/maxresdefault.jpg" group-title="影劇",【中視經典戲劇】光陰的故事全集馬拉松回到自強一村找回眷村歲月最純真的感動
-https://www.youtube.com/watch?v=Zn_nwouK0pQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/o8zhfqIIpj4/maxresdefault.jpg" group-title="影劇",【華視戲劇頻道】全劇小時不斷電一起跟包公辦案
 https://www.youtube.com/watch?v=o8zhfqIIpj4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6ZowCmLBcMY/maxresdefault.jpg" group-title="影劇",【華視戲劇頻道】小時不斷電一起追劇來辦案
@@ -424,14 +418,14 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bPGhJ1YvN3Q/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=bPGhJ1YvN3Q
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8eZ4AdSqC8M/maxresdefault.jpg" group-title="國際",【日テレNEWS】化学賞硤合憲三栄誉教授到着賞授賞式出席日
+https://www.youtube.com/watch?v=8eZ4AdSqC8M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oXZX4XGhDJo/maxresdefault.jpg" group-title="國際",【日テレNEWS】公聴会厳追及不倫関係詳細明女性企業調査認識後関係続政府系記者米拘束国際日
+https://www.youtube.com/watch?v=oXZX4XGhDJo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kFyWKkbu320/maxresdefault.jpg" group-title="國際",【日テレNEWS】支援金年度以降支給額人年間最大万円程度方向調整所得上限万円程度安保文書改定変政治日
 https://www.youtube.com/watch?v=kFyWKkbu320
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/GCMWZ_WGrOQ/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=GCMWZ_WGrOQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HgRtU5MP4jc/maxresdefault.jpg" group-title="國際",【日テレNEWS】公聴会厳追及不倫関係詳細明女性企業調査認識後関係続政府系記者米拘束国際日
-https://www.youtube.com/watch?v=HgRtU5MP4jc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-88lLd00-Jg/maxresdefault.jpg" group-title="國際",【日テレNEWS】化学賞硤合憲三栄誉教授到着賞授賞式出席日
-https://www.youtube.com/watch?v=-88lLd00-Jg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WnB0rnvO9o0/maxresdefault.jpg" group-title="國際",【日テレNEWS】日本三名瀑袋田滝茨城県久慈郡大子町日
 https://www.youtube.com/watch?v=WnB0rnvO9o0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OLcE4yQW-5g/maxresdefault.jpg" group-title="國際",【日テレNEWS】那覇空港日
@@ -454,8 +448,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KA3QWY7f_WA/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】最新月日
-https://www.youtube.com/watch?v=KA3QWY7f_WA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ge5xIlfNzHk/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】朝最新情報月日
+https://www.youtube.com/watch?v=ge5xIlfNzHk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子
 https://www.youtube.com/watch?v=u7kCTaCX_J4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dYpspgeXSaQ/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
@@ -512,8 +506,6 @@ https://www.youtube.com/watch?v=_xo9PbLrpK8
 https://www.youtube.com/watch?v=eEvMO8zGIeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HiI-7_jeKxo/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】政論節目時間連続配信中新聞大白話
 https://www.youtube.com/watch?v=HiI-7_jeKxo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VZxKN2Vc0zI/maxresdefault.jpg" group-title="政論",【全球大視野】黃仁勳婚外情惹禍核武級許可遭撤銷中國戰機突臨日本家門高市徹底慌了炸穿第聶伯河俄軍要把烏克蘭一分為二完整版
-https://www.youtube.com/watch?v=VZxKN2Vc0zI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
@@ -522,12 +514,12 @@ https://www.youtube.com/watch?v=XYSkOnlFads
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fWu6Jw21XBM/maxresdefault.jpg" group-title="政論",【哏傳媒】談天說地論台灣
-https://www.youtube.com/watch?v=fWu6Jw21XBM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yTcUa9cgVlE/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現選後還要找戰犯負責才是真正硬仗郭正亮頻道
 https://www.youtube.com/watch?v=yTcUa9cgVlE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8hYOscofHjs/maxresdefault.jpg" group-title="政論",【57爆新聞】東森晚安新聞黃仁勳握美核武機密與黃樂交往時間重疊冬陽熱如夏各地高溫逾度下周二變天轉濕涼黃仁勳聽證會延燒台股失守台積電跌元
 https://www.youtube.com/watch?v=8hYOscofHjs
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mGcb3S5Sx_U/maxresdefault.jpg" group-title="政論",【頭條開講】川普首訪台積電鳳凰城廠魏哲家率領營運高層出席
+https://www.youtube.com/watch?v=mGcb3S5Sx_U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動總統大選賴沈配沈伯洋笑大家異想天開台中普發萬誤會一場王鴻薇嗆騙票新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
@@ -726,8 +718,6 @@ https://www.youtube.com/watch?v=pSQ0e-ZTZ5g
 https://www.youtube.com/watch?v=GUCaVR88ZFU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uFWjCr5YbUg/maxresdefault.jpg" group-title="風景",【雪霸國家公園 Shei-Pa National Park】雪霸國家公園汶水遊客中心小時
 https://www.youtube.com/watch?v=uFWjCr5YbUg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gHBwgnzaBKg/maxresdefault.jpg" group-title="風景",【雪霸國家公園 Shei-Pa National Park】雪霸國家公園觀霧遊憩區小時
-https://www.youtube.com/watch?v=gHBwgnzaBKg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aGOFDlySzoQ/maxresdefault.jpg" group-title="風景",【雪霸國家公園 Shei-Pa National Park】雪霸國家公園武陵遊憩區小時
 https://www.youtube.com/watch?v=aGOFDlySzoQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2KDE860OW_A/maxresdefault.jpg" group-title="風景",【雪霸國家公園 Shei-Pa National Park】雪霸國家公園雪見遊憩區小時

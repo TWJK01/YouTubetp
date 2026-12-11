@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-11 18:07:49
+# Last Update: 2026-12-11 22:02:52
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -28,9 +28,9 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛迷你劇場情比姊妹深
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映衲履足跡
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映大愛地球村
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映在台灣站起分版
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -460,12 +460,10 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iaWynZQJPrY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】深夜最新情報厳選届朝
-https://www.youtube.com/watch?v=iaWynZQJPrY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tGteeKhDDvY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】朝最新情報厳選届朝
+https://www.youtube.com/watch?v=tGteeKhDDvY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VPLm9-OkP6w/maxresdefault.jpg" group-title="國際",【ANNnewsCH】楽天証券資産情報漏顧客対見舞金円実際役員申請使用朝
 https://www.youtube.com/watch?v=VPLm9-OkP6w
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/lB_eIl0oVVQ/maxresdefault.jpg" group-title="國際",【ANNnewsCH】私的訓練陸自隊員死亡内倉統合幕僚長会見朝
-https://www.youtube.com/watch?v=lB_eIl0oVVQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/N3d6wgtRq80/maxresdefault.jpg" group-title="國際",【ANNnewsCH】不明女性遺体静岡大学生判明男遺棄当日普段通出勤朝
 https://www.youtube.com/watch?v=N3d6wgtRq80
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】羽田空港第時間配信中朝
@@ -474,12 +472,12 @@ https://www.youtube.com/watch?v=Pmdk2kHf-l8
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n3g0rE7fonE/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=n3g0rE7fonE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i4YQ-uPxdh8/maxresdefault.jpg" group-title="國際",【日テレNEWS】消費税減税法案参議院特別委員会否決与党週明本会議逆転可決成立目指構政治日
 https://www.youtube.com/watch?v=i4YQ-uPxdh8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SMs3SuGnTMs/maxresdefault.jpg" group-title="國際",【日テレNEWS】新首相氏軍元参謀総長大統領電話会談氏退陣中東一変失敗国際日
 https://www.youtube.com/watch?v=SMs3SuGnTMs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wfSFDbw4ODc/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=wfSFDbw4ODc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/v73OnwmMqYQ/maxresdefault.jpg" group-title="國際",【日テレNEWS】国際日
 https://www.youtube.com/watch?v=v73OnwmMqYQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
@@ -500,8 +498,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eJbaN6xgmmQ/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】最新月日
-https://www.youtube.com/watch?v=eJbaN6xgmmQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tAqPa6IXJJo/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】朝最新情報月日
+https://www.youtube.com/watch?v=tAqPa6IXJJo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
 https://www.youtube.com/watch?v=hiq8wvRSrec
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子

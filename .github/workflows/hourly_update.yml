@@ -2,7 +2,7 @@ name: Hourly M3U Update
 
 on:
   schedule:
-    - cron: '0 * * * *'  # 核心設定：每小時執行一次
+    - cron: '17 * * * *'  # 每小時 :17 執行（YouTube 更新後）
   workflow_dispatch:      # 保留手動執行按鈕，方便測試
   push:
     branches: [ main, master ]

@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-12 09:20:33
+# Last Update: 2026-12-12 09:31:31
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -24,6 +24,8 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】#LIVE: CTS News
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/30ti9YmfaOI/maxresdefault.jpg" group-title="台灣",【民視新聞網】雲林縣長驗票全數完成劉建國仍領先票勝出民視快新聞
+https://www.youtube.com/watch?v=30ti9YmfaOI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ha_KVi6t0Dg/maxresdefault.jpg" group-title="台灣",【民視新聞網】東亞超級聯賽澳門昊駿台北富邦勇士民視快新聞
 https://www.youtube.com/watch?v=ha_KVi6t0Dg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞網】民視新聞小時新聞台湾
@@ -394,8 +396,6 @@ https://www.youtube.com/watch?v=BFybWptwXLQ
 https://www.youtube.com/watch?v=-eypTJit2Xg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s_lwb8IGiQA/maxresdefault.jpg" group-title="體育",【P LEAGUE+】台鋼獵鷹洋基工程方舟
 https://www.youtube.com/watch?v=s_lwb8IGiQA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MlHciNT-GAY/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽桃園台啤永豐雲豹新北中信特攻
-https://www.youtube.com/watch?v=MlHciNT-GAY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CBTYr1FAEnU/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王福爾摩沙夢想家
 https://www.youtube.com/watch?v=CBTYr1FAEnU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WssP5G-VwOw/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟恐怖鴿子辣媽她老公那隊
@@ -406,10 +406,10 @@ https://www.youtube.com/watch?v=QNc5tz1boL4
 https://www.youtube.com/watch?v=tdmy4sGdr_A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCTfJ52K1_A/maxresdefault.jpg" group-title="體育",【TPVL 台灣職業排球聯盟】例行賽臺中連莊臺北伊斯特敢闖
 https://www.youtube.com/watch?v=TCTfJ52K1_A
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KnrY-HFCwnM/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽東吳法律中正法律
+https://www.youtube.com/watch?v=KnrY-HFCwnM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m3SIENjpwx8/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽北大法律銘傳法律
 https://www.youtube.com/watch?v=m3SIENjpwx8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V9B2adw_zmI/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽臺大法律東吳法律
-https://www.youtube.com/watch?v=V9B2adw_zmI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3s2kYLJRlKQ/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽幸福驗屋公園阿伯
 https://www.youtube.com/watch?v=3s2kYLJRlKQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/39eymK2f1RI/maxresdefault.jpg" group-title="體育",【日本B聯盟】NAGASAKI VELCA
@@ -508,10 +508,6 @@ https://www.youtube.com/watch?v=40GqAOnQGoA
 https://www.youtube.com/watch?v=3MOrgUjiigE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/4xKQcLax56Y/maxresdefault.jpg" group-title="音樂",【Dark City Sounds】Best Hip Hop &
 https://www.youtube.com/watch?v=4xKQcLax56Y
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sfMfiuozzXw/maxresdefault.jpg" group-title="音樂",【MEET48 Global】焕新公演巡演北京站
-https://www.youtube.com/watch?v=sfMfiuozzXw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xOFQP7DUFK0/maxresdefault.jpg" group-title="音樂",【MEET48 Global】拾忆第四十二场
-https://www.youtube.com/watch?v=xOFQP7DUFK0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QqZVMPJmP0A/maxresdefault.jpg" group-title="國際",【ANNnewsCH】夜最新情報厳選届朝
@@ -626,6 +622,8 @@ https://www.youtube.com/watch?v=w_dqgeGTlpw
 https://www.youtube.com/watch?v=KUv6poLq4aM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9ekGzMw6mVU/maxresdefault.jpg" group-title="政論",【新聞大白話】特報
 https://www.youtube.com/watch?v=9ekGzMw6mVU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EFFlIbr8ECE/maxresdefault.jpg" group-title="政論",【前進新台灣】晚間新聞盧秀燕喊值得更好的台中惹議何欣純霸氣接招我們會做得更好
+https://www.youtube.com/watch?v=EFFlIbr8ECE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LMjKLPIrncg/maxresdefault.jpg" group-title="政論",【前進新台灣】本週精彩話題不斷電王偊菁主持三立新聞台
 https://www.youtube.com/watch?v=LMjKLPIrncg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0UiXxx5tJhU/maxresdefault.jpg" group-title="政論",【新聞龍捲風】山邊媽大台北贊境媽祖遊船八里淡水祈福

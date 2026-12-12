@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-12 11:48:44
+# Last Update: 2026-12-12 13:36:09
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -26,15 +26,13 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】#LIVE: CTS News
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CjXKBaOtIKA/maxresdefault.jpg" group-title="台灣",【民視新聞網】花蓮選務爆爭議張峻陣營列四大違失提選舉無效之訴戴錫欽放棄連任陳炳甫表態日登記角逐議長寶座藍白合天崩開局黃國昌嗆國民黨窗口歇業中
-https://www.youtube.com/watch?v=CjXKBaOtIKA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞網】民視新聞小時新聞台湾
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛夜安新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映人間菩提
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映大愛夜安新聞
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映人間菩提
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -402,6 +400,8 @@ https://www.youtube.com/watch?v=3Ta-40EpQ_4
 https://www.youtube.com/watch?v=BFybWptwXLQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-eypTJit2Xg/maxresdefault.jpg" group-title="體育",【HOP Sports】企業排球聯賽G36新竹可利工程師vs屏東台電
 https://www.youtube.com/watch?v=-eypTJit2Xg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2hyj56z10ew/maxresdefault.jpg" group-title="體育",【World Table Tennis】WTT Finals Hong Kong Day 4 Session 2
+https://www.youtube.com/watch?v=2hyj56z10ew
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z2sd_Y3QZXs/maxresdefault.jpg" group-title="體育",【HOP Sports】例行賽臺北鳳凰雲林美津濃企業年甲級男女排球聯賽
 https://www.youtube.com/watch?v=Z2sd_Y3QZXs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VIZmzEGJscs/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王福爾摩沙夢想家
@@ -410,12 +410,12 @@ https://www.youtube.com/watch?v=VIZmzEGJscs
 https://www.youtube.com/watch?v=IUf1f3LE6oE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCTfJ52K1_A/maxresdefault.jpg" group-title="體育",【TPVL 台灣職業排球聯盟】例行賽臺中連莊臺北伊斯特敢闖
 https://www.youtube.com/watch?v=TCTfJ52K1_A
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/gyukILm3HPc/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽銘傳法律成大法律
+https://www.youtube.com/watch?v=gyukILm3HPc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zt1vlefBiGk/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽中正法律台大法律
 https://www.youtube.com/watch?v=zt1vlefBiGk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8ETdtWvtBmA/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽佳飛雅醫美川業肉圓
 https://www.youtube.com/watch?v=8ETdtWvtBmA
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kjSCgffHuTM/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽輔大法律政大法律
-https://www.youtube.com/watch?v=kjSCgffHuTM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/27jKyxEDr1k/maxresdefault.jpg" group-title="體育",【WCW】LIVE: WCW Watch
 https://www.youtube.com/watch?v=27jKyxEDr1k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JS94ZmhYUHQ/maxresdefault.jpg" group-title="體育",【BattleBots】🔴 LIVE Battlebo

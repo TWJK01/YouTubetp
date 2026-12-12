@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-12 08:50:15
+# Last Update: 2026-12-12 09:12:07
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -24,16 +24,16 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】#LIVE: CTS News
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ha_KVi6t0Dg/maxresdefault.jpg" group-title="台灣",【民視新聞網】東亞超級聯賽澳門昊駿台北富邦勇士民視快新聞
+https://www.youtube.com/watch?v=ha_KVi6t0Dg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞網】民視新聞小時新聞台湾
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映映照人生
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛全紀實
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映在台灣站起分版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映好戲成雙白袍的約定
 https://www.youtube.com/watch?v=QDxRJP-wfeI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JRZKXiDtm0k/maxresdefault.jpg" group-title="台灣",【鏡新聞】漂遊者森林音樂祭連三天熱鬧登場組海內外卡司齊聚月老馬兒露營一次玩王月芳
-https://www.youtube.com/watch?v=JRZKXiDtm0k
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】頻道小時台湾時間放送
@@ -48,8 +48,8 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立LIVE新聞】三立新聞海外版放送
 https://www.youtube.com/watch?v=hGJkDZDchYI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eI7ismFXHKI/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】以色列變天納坦確定下台中俄朝三線施壓日本中國人又遇襲川普跟習近平談了普丁給出戰爭暗示中天電視
-https://www.youtube.com/watch?v=eI7ismFXHKI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/YS3NyrzWU9M/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】雲林驗票出爐劉建國勝出張嘉郡不提選舉無效訴訟梁傑財案歲女嫌恐釋放台裔眾議員發起哀悼活動何織羽報新聞中天電視
+https://www.youtube.com/watch?v=YS3NyrzWU9M
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/a7Cvzz1BUv8/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】山邊媽大台北贊境媽祖遊船八里淡水祈福中天新聞
 https://www.youtube.com/watch?v=a7Cvzz1BUv8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MZhMxKNtOnA/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視
@@ -142,8 +142,6 @@ https://www.youtube.com/watch?v=cimbpAZUjzw
 https://www.youtube.com/watch?v=5sFglcMEm7I
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/N-l4LI3ar84/maxresdefault.jpg" group-title="綜藝",【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代
 https://www.youtube.com/watch?v=N-l4LI3ar84
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q5XcxfggtH4/maxresdefault.jpg" group-title="綜藝",【超級夜總會】彰化成美文化園彩排
-https://www.youtube.com/watch?v=q5XcxfggtH4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
 https://www.youtube.com/watch?v=xyCB4q1wM_o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xz5nXSzKQLI/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台中美食篇不間斷
@@ -388,42 +386,32 @@ https://www.youtube.com/watch?v=plafD4-z-DE
 https://www.youtube.com/watch?v=dt6dEz1rDzo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s1Ylmj87gXY/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴LIVE 24/7! Wiz
 https://www.youtube.com/watch?v=s1Ylmj87gXY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ysLNRVkVYzE/maxresdefault.jpg" group-title="體育",【World Table Tennis】WTT Finals Hong Kong Day 4 Session 1
-https://www.youtube.com/watch?v=ysLNRVkVYzE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tE8_BR2xk4A/maxresdefault.jpg" group-title="體育",【運動部】港都盃全國撞球錦標賽
-https://www.youtube.com/watch?v=tE8_BR2xk4A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cuHykArQq_0/maxresdefault.jpg" group-title="體育",【HOP Sports】港都盃全國撞球錦標賽預賽
-https://www.youtube.com/watch?v=cuHykArQq_0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3Ta-40EpQ_4/maxresdefault.jpg" group-title="體育",【運動部】北科附工盃新南向籃球邀請賽
 https://www.youtube.com/watch?v=3Ta-40EpQ_4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BFybWptwXLQ/maxresdefault.jpg" group-title="體育",【運動部】聖誕盃足球邀請賽
 https://www.youtube.com/watch?v=BFybWptwXLQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-eypTJit2Xg/maxresdefault.jpg" group-title="體育",【HOP Sports】企業排球聯賽G36新竹可利工程師vs屏東台電
 https://www.youtube.com/watch?v=-eypTJit2Xg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/s_lwb8IGiQA/maxresdefault.jpg" group-title="體育",【P LEAGUE+】台鋼獵鷹洋基工程方舟
+https://www.youtube.com/watch?v=s_lwb8IGiQA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MlHciNT-GAY/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽桃園台啤永豐雲豹新北中信特攻
+https://www.youtube.com/watch?v=MlHciNT-GAY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CBTYr1FAEnU/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽新北國王福爾摩沙夢想家
 https://www.youtube.com/watch?v=CBTYr1FAEnU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fBalG-dRX28/maxresdefault.jpg" group-title="體育",【TPBL】蝦皮購物例行賽桃園台啤永豐雲豹新北中信特攻
-https://www.youtube.com/watch?v=fBalG-dRX28
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PW_el5RGeCw/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟南昌鼎邊銼仙草雞
-https://www.youtube.com/watch?v=PW_el5RGeCw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HFlkxFe7JvI/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟老人與球益福不銹鋼材
-https://www.youtube.com/watch?v=HFlkxFe7JvI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BTx04wHnou4/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟
-https://www.youtube.com/watch?v=BTx04wHnou4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/J7B7mxvuVYU/maxresdefault.jpg" group-title="體育",【MAX籃球聯盟】車庫古物盈隆建設欣興電子
-https://www.youtube.com/watch?v=J7B7mxvuVYU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WssP5G-VwOw/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟恐怖鴿子辣媽她老公那隊
+https://www.youtube.com/watch?v=WssP5G-VwOw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QNc5tz1boL4/maxresdefault.jpg" group-title="體育",【CBC籃球聯盟】籃球聯盟快刻立手機維修
+https://www.youtube.com/watch?v=QNc5tz1boL4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tdmy4sGdr_A/maxresdefault.jpg" group-title="體育",【MAX籃球聯盟】健泰營造龍捲風洗車新屋北海加油站
+https://www.youtube.com/watch?v=tdmy4sGdr_A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCTfJ52K1_A/maxresdefault.jpg" group-title="體育",【TPVL 台灣職業排球聯盟】例行賽臺中連莊臺北伊斯特敢闖
 https://www.youtube.com/watch?v=TCTfJ52K1_A
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m3SIENjpwx8/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽北大法律銘傳法律
+https://www.youtube.com/watch?v=m3SIENjpwx8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V9B2adw_zmI/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽臺大法律東吳法律
 https://www.youtube.com/watch?v=V9B2adw_zmI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iHnwUEJLFPY/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽銘傳法律輔大法律
-https://www.youtube.com/watch?v=iHnwUEJLFPY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uMyOUGPXX-0/maxresdefault.jpg" group-title="體育",【籃海運動】北區大專院校法律系籃球錦標賽台大法律東吳法律
-https://www.youtube.com/watch?v=uMyOUGPXX-0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3s2kYLJRlKQ/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽幸福驗屋公園阿伯
 https://www.youtube.com/watch?v=3s2kYLJRlKQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/anSlvVwH9rU/maxresdefault.jpg" group-title="體育",【籃海運動】週末籃球聯賽東經熱
-https://www.youtube.com/watch?v=anSlvVwH9rU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/39eymK2f1RI/maxresdefault.jpg" group-title="體育",【日本B聯盟】NAGASAKI VELCA
 https://www.youtube.com/watch?v=39eymK2f1RI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/27jKyxEDr1k/maxresdefault.jpg" group-title="體育",【WCW】LIVE: WCW Watch
@@ -522,14 +510,12 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sfMfiuozzXw/maxresdefault.jpg" group-title="音樂",【MEET48 Global】焕新公演巡演北京站
 https://www.youtube.com/watch?v=sfMfiuozzXw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Kihjmq1qZdk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】勇气重生公演首演
-https://www.youtube.com/watch?v=Kihjmq1qZdk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mT-zmbgveRk/maxresdefault.jpg" group-title="音樂",【MEET48 Global】偶像进阶计划逐梦组第十四场
-https://www.youtube.com/watch?v=mT-zmbgveRk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xOFQP7DUFK0/maxresdefault.jpg" group-title="音樂",【MEET48 Global】拾忆第四十二场
 https://www.youtube.com/watch?v=xOFQP7DUFK0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QqZVMPJmP0A/maxresdefault.jpg" group-title="國際",【ANNnewsCH】夜最新情報厳選届朝
+https://www.youtube.com/watch?v=QqZVMPJmP0A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/U4DZF8WOa7c/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
 https://www.youtube.com/watch?v=U4DZF8WOa7c
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KoIVWkbbrRY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】人静岡大学生判明月行方不明静岡掛川市目撃最後死亡女子大学生朝
@@ -542,12 +528,12 @@ https://www.youtube.com/watch?v=Pmdk2kHf-l8
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OCIXfyfRPR8/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
+https://www.youtube.com/watch?v=OCIXfyfRPR8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EVfHcT0jWPY/maxresdefault.jpg" group-title="國際",【日テレNEWS】那覇空港日
 https://www.youtube.com/watch?v=EVfHcT0jWPY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rR-askcwEKE/maxresdefault.jpg" group-title="國際",【日テレNEWS】消費税減税法案参院特別委否決与党側週明本会議逆転可決成立考政治日
 https://www.youtube.com/watch?v=rR-askcwEKE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9xg0Mz9gM8Y/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
-https://www.youtube.com/watch?v=9xg0Mz9gM8Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/L8l5TbSfkdA/maxresdefault.jpg" group-title="國際",【日テレNEWS】氏氏氏相次電話会談年末年始一時的停戦合意国際日
 https://www.youtube.com/watch?v=L8l5TbSfkdA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/v73OnwmMqYQ/maxresdefault.jpg" group-title="國際",【日テレNEWS】国際日
@@ -570,8 +556,8 @@ https://www.youtube.com/watch?v=oW2Gb8YoGAg
 https://www.youtube.com/watch?v=e2pgLUmaxGs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IimtbuqYIE8/maxresdefault.jpg" group-title="國際",【NHK WORLD-JAPAN】LIVE: NHK WORLD
 https://www.youtube.com/watch?v=IimtbuqYIE8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/evAHscNv9vI/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】昼最新情報月日
-https://www.youtube.com/watch?v=evAHscNv9vI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/iW9_vz7gt6g/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】夜最新情報月日
+https://www.youtube.com/watch?v=iW9_vz7gt6g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
 https://www.youtube.com/watch?v=hiq8wvRSrec
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子
@@ -598,6 +584,8 @@ https://www.youtube.com/watch?v=pal2nU2c5jk
 https://www.youtube.com/watch?v=w5T3t9iDEso
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-VTD_D8kNWY/maxresdefault.jpg" group-title="國際",【JTBC News】뉴스룸 - 14일 헌재 전원
+https://www.youtube.com/watch?v=-VTD_D8kNWY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kCFlhGKrfmY/maxresdefault.jpg" group-title="國際",【JTBC News】오세훈 조희대 탄핵반대 서
 https://www.youtube.com/watch?v=kCFlhGKrfmY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HZOoVqVyYAE/maxresdefault.jpg" group-title="國際",【JTBC News】2년 전 계엄 규탄했던 대학

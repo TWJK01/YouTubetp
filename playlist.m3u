@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-14 21:38:23
+# Last Update: 2026-12-14 22:26:29
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -30,7 +30,7 @@ https://www.youtube.com/watch?v=ylYJSBUgaMA
 https://www.youtube.com/watch?v=hg4nYb3jE9A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映靜思妙蓮華
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映樂事美聲錄
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映高僧傳
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -100,6 +100,8 @@ https://www.youtube.com/watch?v=X-HTZdV960U
 https://www.youtube.com/watch?v=1IOD9v47e_Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】習近平出席峰會並發表重要講話峰會特朗普發表開幕致辭俄總統普京以視頻方式出席峰會並講話小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vcOQz-OJ_DY/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞晨早新聞報道即時新聞港聞兩岸國際資訊
+https://www.youtube.com/watch?v=vcOQz-OJ_DY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Kih47sYfIPk/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -538,6 +540,8 @@ https://www.youtube.com/watch?v=JuN0OwO37Sg
 https://www.youtube.com/watch?v=ZzcKJ7z-hEs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/d0lWHJPry6A/maxresdefault.jpg" group-title="國際",【연합뉴스TV】오라클 예상 웃도는 분기
+https://www.youtube.com/watch?v=d0lWHJPry6A
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Uoe5hI2GAaI/maxresdefault.jpg" group-title="國際",【연합뉴스TV】강원 산지 10cm 폭설 더
 https://www.youtube.com/watch?v=Uoe5hI2GAaI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PQ7aBluZ6pg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】40㎜ 비·20㎝ 습설·시속
@@ -546,12 +550,10 @@ https://www.youtube.com/watch?v=PQ7aBluZ6pg
 https://www.youtube.com/watch?v=g4niP9aDrRQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mIYwodpz56I/maxresdefault.jpg" group-title="國際",【JTBC News】트럼프 노골적 '시진핑 챙기
-https://www.youtube.com/watch?v=mIYwodpz56I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CF6j4xUbj80/maxresdefault.jpg" group-title="國際",【JTBC News】'지지율 빨간불' 미룰수록
-https://www.youtube.com/watch?v=CF6j4xUbj80
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9uYFR3tAhLQ/maxresdefault.jpg" group-title="國際",【JTBC News】호남 대학서도 '이게 맞나?
-https://www.youtube.com/watch?v=9uYFR3tAhLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Nz2ljffxh_U/maxresdefault.jpg" group-title="國際",【JTBC News】김혜경 여사 G20 정상회
+https://www.youtube.com/watch?v=Nz2ljffxh_U
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0qbsnWqgqlM/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=0qbsnWqgqlM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_Ou2n4rse34/maxresdefault.jpg" group-title="國際",【JTBC News】양복 문건 꺼내 '웃는 이상
 https://www.youtube.com/watch?v=_Ou2n4rse34
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
@@ -594,6 +596,8 @@ https://www.youtube.com/watch?v=S4iVwElf338
 https://www.youtube.com/watch?v=didkukfD9QA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xbNWkUyxQGM/maxresdefault.jpg" group-title="購物",【momo購物二台】購物二台頻道小時線上
 https://www.youtube.com/watch?v=xbNWkUyxQGM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5Qz4JxWjHs8/maxresdefault.jpg" group-title="購物",【信吉衛視】現正中
+https://www.youtube.com/watch?v=5Qz4JxWjHs8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/HBTaw9FD3nM/maxresdefault.jpg" group-title="購物",【信吉衛視】頻道小時
 https://www.youtube.com/watch?v=HBTaw9FD3nM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rc8px6ti8fc/maxresdefault.jpg" group-title="購物",【ViVa TV美好家庭購物】美好購物台線上看

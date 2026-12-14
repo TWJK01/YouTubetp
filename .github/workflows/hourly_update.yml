@@ -7,6 +7,10 @@ on:
   push:
     branches: [ main, master ]
 
+concurrency:
+  group: hourly-m3u-update
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -35,6 +39,7 @@ jobs:
           git add playlist.m3u
           if [ -n "$(git status --porcelain)" ]; then
             git commit -m "Auto-update: $(date)"
+            git pull --rebase origin main || true
             git push
           else
             echo "內容無變動，跳過更新。"

@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-16 21:43:00
+# Last Update: 2026-12-16 23:15:15
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -28,9 +28,9 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映法華經序中文版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映靜思妙蓮華
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映農夫與他的田
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映高僧傳
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -94,6 +94,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】特朗普不支持台灣地區領導人想法和舉動外交部回應中日領導人峰會互動特朗普稱將就下一步對伊政策作決定小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ebLpZydICcg/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞晨早新聞報道即時新聞港聞兩岸國際資訊
+https://www.youtube.com/watch?v=ebLpZydICcg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Kih47sYfIPk/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -202,8 +204,6 @@ https://www.youtube.com/watch?v=IANprWnVoaM
 https://www.youtube.com/watch?v=sGdUaM5pJ9Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/IHTSRfn_-vw/maxresdefault.jpg" group-title="影劇",【台視時光機】歌仔戲國寶世紀初戀楊麗花歌仔戲合輯風流才子唐伯虎薛平貴情海斷腸花狸貓換太子
 https://www.youtube.com/watch?v=IHTSRfn_-vw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1FJWN8fXUx8/maxresdefault.jpg" group-title="影劇",【台視時光機】鬼月過了鬼故事還沒完膽小鬼先別走今晚繼續一起看鬼話連篇精彩繼續開播中一起回味經典看看那些鬼話到底有多毛澎恰恰曾慶瑜
-https://www.youtube.com/watch?v=1FJWN8fXUx8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qVm9WTxK3Xc/maxresdefault.jpg" group-title="影劇",【台視時光機】挑戰你的極限精彩類戲劇一次看個夠
 https://www.youtube.com/watch?v=qVm9WTxK3Xc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cudUOkO_hbo/maxresdefault.jpg" group-title="影劇",【台視時光機】楊麗花經典神作回歸唐伯虎假風流真智謀點秋香抱得美人歸風流才子唐伯虎
@@ -542,6 +542,10 @@ https://www.youtube.com/watch?v=eMc5iG2j01s
 https://www.youtube.com/watch?v=4NeoBrV71Us
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z_RQI19MnPg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】AI 반도체주 강세…뉴욕증시
+https://www.youtube.com/watch?v=Z_RQI19MnPg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0twKbmKHFgY/maxresdefault.jpg" group-title="國際",【연합뉴스TV】오전까지 전국 비…강원 산지
+https://www.youtube.com/watch?v=0twKbmKHFgY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hcQZIjx-4hI/maxresdefault.jpg" group-title="國際",【연합뉴스TV】산업단지 전기마저 일주일에
 https://www.youtube.com/watch?v=hcQZIjx-4hI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/JDNStp6Z8iA/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"40·50대마저 등돌렸다"
@@ -550,18 +554,16 @@ https://www.youtube.com/watch?v=JDNStp6Z8iA
 https://www.youtube.com/watch?v=G4PwIMBS-d8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y2Ak00-qB8k/maxresdefault.jpg" group-title="國際",【연합뉴스TV】시진핑이 트럼프 만나더니…별
 https://www.youtube.com/watch?v=Y2Ak00-qB8k
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SvK5SL5ULDk/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'최대 15㎝' 폭설 특보
-https://www.youtube.com/watch?v=SvK5SL5ULDk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/W4bxh1G3bew/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'최대 50㎜' 끝없는 겨울
-https://www.youtube.com/watch?v=W4bxh1G3bew
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CDevcdCyDms/maxresdefault.jpg" group-title="國際",【JTBC News】더불어민주당 '민티07' 생
+https://www.youtube.com/watch?v=CDevcdCyDms
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oyL6c_Y_Gyc/maxresdefault.jpg" group-title="國際",【JTBC News】이재명 대통령 페루 리마
+https://www.youtube.com/watch?v=oyL6c_Y_Gyc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/sCW8fMaldKo/maxresdefault.jpg" group-title="國際",【JTBC News】화면 고장에 "휴대전화 내비
 https://www.youtube.com/watch?v=sCW8fMaldKo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9HP9zU7uHKk/maxresdefault.jpg" group-title="國際",【JTBC News】한계 다다른 분노…해결 열쇠
 https://www.youtube.com/watch?v=9HP9zU7uHKk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-miCeIZfMHs/maxresdefault.jpg" group-title="國際",【JTBC News】"복붙" 의식한 듯 "한 줄
-https://www.youtube.com/watch?v=-miCeIZfMHs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rbpSmF5jOP4/maxresdefault.jpg" group-title="國際",【JTBC News】트럼프 막무가내로 "패스"…
 https://www.youtube.com/watch?v=rbpSmF5jOP4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA

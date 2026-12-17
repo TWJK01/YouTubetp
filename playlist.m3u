@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-17 03:32:52
+# Last Update: 2026-12-17 04:25:57
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -14,10 +14,14 @@ https://www.youtube.com/watch?v=KyT4qSK8lJo
 https://www.youtube.com/watch?v=SgRKSTXk5cc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_-25RVVJANI/maxresdefault.jpg" group-title="台灣",【台灣颱風論壇】花蓮萬里溪堰塞湖
 https://www.youtube.com/watch?v=_-25RVVJANI
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mKVqVH2Ls7g/maxresdefault.jpg" group-title="台灣",【台視新聞】台語大頭條
-https://www.youtube.com/watch?v=mKVqVH2Ls7g
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KXhhEWpuEcc/maxresdefault.jpg" group-title="台灣",【台視新聞】午間大頭條載歲兒停等紅燈遭脫序醉男推倒母子驚嚇
+https://www.youtube.com/watch?v=KXhhEWpuEcc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZlVcyi5ATWA/maxresdefault.jpg" group-title="台灣",【台視新聞】國民年金社福津貼行政院會後記者會
+https://www.youtube.com/watch?v=ZlVcyi5ATWA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9iRAqBMakXY/maxresdefault.jpg" group-title="台灣",【台視新聞】台小時線上台湾
 https://www.youtube.com/watch?v=9iRAqBMakXY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Zi-5agDCWpI/maxresdefault.jpg" group-title="台灣",【中視新聞】中視午間新聞線上看
+https://www.youtube.com/watch?v=Zi-5agDCWpI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/baDV1O5EBP0/maxresdefault.jpg" group-title="台灣",【中視新聞】頻道小時線上台湾
 https://www.youtube.com/watch?v=baDV1O5EBP0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TCnaIE_SAtM/maxresdefault.jpg" group-title="台灣",【中視新聞 HD】中視新聞頻道小時線上台湾
@@ -26,20 +30,42 @@ https://www.youtube.com/watch?v=TCnaIE_SAtM
 https://www.youtube.com/watch?v=KMMHw8rllic
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wM0g8EoUZ_E/maxresdefault.jpg" group-title="台灣",【華視新聞】#LIVE: CTS News
 https://www.youtube.com/watch?v=wM0g8EoUZ_E
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1SDdPyfKI2w/maxresdefault.jpg" group-title="台灣",【民視新聞網】蕭美琴副總統出席台灣美容美髮美材化妝品國際專業展開幕典禮民視快新聞
-https://www.youtube.com/watch?v=1SDdPyfKI2w
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/254222OVVQ0/maxresdefault.jpg" group-title="台灣",【民視新聞網】台灣民眾黨第三屆黨主席選舉政見發表會民視快新聞
+https://www.youtube.com/watch?v=254222OVVQ0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ufy734gYR4E/maxresdefault.jpg" group-title="台灣",【民視新聞網】陳亭妃公布台南新市府團隊農業局體育局及研考會首長人事最新民視快新聞
+https://www.youtube.com/watch?v=ufy734gYR4E
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_2wfg0puC6g/maxresdefault.jpg" group-title="台灣",【民視新聞網】溫嵐最新唱片單曲好歌不斷民視快新聞
+https://www.youtube.com/watch?v=_2wfg0puC6g
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ufe4al26R8k/maxresdefault.jpg" group-title="台灣",【民視新聞網】民眾黨索資台北大學查資料沈伯洋白色恐怖式的追殺黃仁勳疑作偽證台灣等十國列入調查美商長今聽證假投資機房藏南屯詐團吸金萬人落網
+https://www.youtube.com/watch?v=ufe4al26R8k
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/J38BaFvhOec/maxresdefault.jpg" group-title="台灣",【民視新聞網】國民年金津貼調增有望推動行政院院後記者會最新回應民視快新聞
+https://www.youtube.com/watch?v=J38BaFvhOec
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0o3XK52Wv1Q/maxresdefault.jpg" group-title="台灣",【民視新聞網】沈伯洋最愛銅鑼燒今北院開賣小水滴一早排隊現場直擊民視快新聞
+https://www.youtube.com/watch?v=0o3XK52Wv1Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EabFLLsUUHU/maxresdefault.jpg" group-title="台灣",【民視新聞網】教召改制引議沈伯洋出席青年要求兵役大改革記者會最新回應民視快新聞
 https://www.youtube.com/watch?v=EabFLLsUUHU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ylYJSBUgaMA/maxresdefault.jpg" group-title="台灣",【民視新聞網】民視新聞小時新聞台湾
 https://www.youtube.com/watch?v=ylYJSBUgaMA
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pIPllk8-pB0/maxresdefault.jpg" group-title="台灣",【公視新聞網】國民年金等社福津貼調增推動行政院會後記者會現場
+https://www.youtube.com/watch?v=pIPllk8-pB0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映農夫與他的田
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛午安新聞
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映農夫與他的田
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映大愛午安新聞
 https://www.youtube.com/watch?v=QDxRJP-wfeI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A6LiA1GIdo4/maxresdefault.jpg" group-title="台灣",【鏡新聞】黃國昌發表主席選舉政見說明總統大選布局
+https://www.youtube.com/watch?v=A6LiA1GIdo4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/z2wiHSpBUhw/maxresdefault.jpg" group-title="台灣",【鏡新聞】白營發函北大查沈伯洋法盲黨秋後算帳蔣萬安被降格蔣先生賣藍小雞業力引爆盧秀燕鄭麗文會面沒談傅崐萁逼鄭釋兵權黃國昌肖想出戰中午鏡來講
+https://www.youtube.com/watch?v=z2wiHSpBUhw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2noUi9kypqQ/maxresdefault.jpg" group-title="台灣",【鏡新聞】午間新聞
+https://www.youtube.com/watch?v=2noUi9kypqQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/tuTF0Iy3Z98/maxresdefault.jpg" group-title="台灣",【鏡新聞】國民年金老農津貼及社福津貼行政院會後記者會說明
+https://www.youtube.com/watch?v=tuTF0Iy3Z98
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wo6KmdXEzEM/maxresdefault.jpg" group-title="台灣",【東森新聞】東森午安新聞冷空氣低溫再下修首波不排除挑戰強冷氣團贓車藏億輝達晶片盧特尼克今赴國會拷問夫帶妻吃薑母鴨遭煞埋伏騎樓砍雙腳
+https://www.youtube.com/watch?v=wo6KmdXEzEM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/V1p33hqPrUk/maxresdefault.jpg" group-title="台灣",【東森新聞】頻道小時台湾時間放送
 https://www.youtube.com/watch?v=V1p33hqPrUk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/E0zhe2gkXBs/maxresdefault.jpg" group-title="台灣",【東森新聞】頻道小時線上台湾時間放送
@@ -48,8 +74,6 @@ https://www.youtube.com/watch?v=E0zhe2gkXBs
 https://www.youtube.com/watch?v=Q9FYTnMHDe8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pF507BLtbqU/maxresdefault.jpg" group-title="台灣",【三立iNEWS】三立財經台灣財經新聞生放送三立財經
 https://www.youtube.com/watch?v=pF507BLtbqU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LwWWlZDW3Rs/maxresdefault.jpg" group-title="台灣",【三立LIVE新聞】何時表態選總統盧秀燕見完鄭麗文北上赴行政院會三立新聞
-https://www.youtube.com/watch?v=LwWWlZDW3Rs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0pSsOaSxWhE/maxresdefault.jpg" group-title="台灣",【三立LIVE新聞】全台灣地震即時監測台湾地震速報
 https://www.youtube.com/watch?v=0pSsOaSxWhE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yeYC0mbSIOo/maxresdefault.jpg" group-title="台灣",【三立LIVE新聞】三立新聞頻道小時即時新聞
@@ -58,26 +82,18 @@ https://www.youtube.com/watch?v=yeYC0mbSIOo
 https://www.youtube.com/watch?v=hGJkDZDchYI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KWBgyop6aS4/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】鄭盧閉門談話內容曝光藍營黨團自救出招沈伯洋北大兼職資料掀底民眾黨挖角管中閔戰林佩潔劉又嘉報新聞中天新聞
 https://www.youtube.com/watch?v=KWBgyop6aS4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/VxvldmkBwYw/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】民眾黨向北大索討近十年研究計畫沈伯洋陳智菡最新說明中天電視
-https://www.youtube.com/watch?v=VxvldmkBwYw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QpZkLBs8YmE/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】搭配葉林傳選北市正副議長陳炳甫受訪最新中天新聞
-https://www.youtube.com/watch?v=QpZkLBs8YmE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7Az3LLLCaHQ/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】洪孟楷徐巧芯記者會籲鄭麗文月中旬前完成總統提名中天電視
-https://www.youtube.com/watch?v=7Az3LLLCaHQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/SIwbY1lwxC4/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】民眾黨向北大索討近十年研究計畫沈伯洋陳智菡最新說明中天電視
-https://www.youtube.com/watch?v=SIwbY1lwxC4
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qDB6uF3pLq4/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】盧秀燕宣佈參選的最佳時間點中天電視
+https://www.youtube.com/watch?v=qDB6uF3pLq4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Y5rGuKaSezQ/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】卸任倒數不到天盧秀燕赴行政院會道別和道謝中天新聞
 https://www.youtube.com/watch?v=Y5rGuKaSezQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/A9UWUWVMsE0/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】國安基金擴增至兆或兆元立法院公聽會最新財政委員會中天新聞
-https://www.youtube.com/watch?v=A9UWUWVMsE0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/EI26sniMQOs/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】詐欺及毒品販運嫌疑人強制處分機制檢討鄭銘謙專報備詢司法委員會中天新聞
 https://www.youtube.com/watch?v=EI26sniMQOs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MZhMxKNtOnA/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視
 https://www.youtube.com/watch?v=MZhMxKNtOnA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】中天新聞小時新聞台湾放送中天電視
 https://www.youtube.com/watch?v=vr3XyVCR4T0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ybfUotcr8Tc/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】洛杉磯首映紅毯訪問即時翻譯原音呈現
-https://www.youtube.com/watch?v=ybfUotcr8Tc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/f0HhXAaqXzs/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】午間整點新聞重點
+https://www.youtube.com/watch?v=f0HhXAaqXzs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/m_dhMSvUCIc/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】網路獨家新聞小時台湾世界中時間配信中台
 https://www.youtube.com/watch?v=m_dhMSvUCIc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2mCSYvcfhtc/maxresdefault.jpg" group-title="台灣",【TVBS NEWS】新聞台小時台湾世界中時間配信中
@@ -98,26 +114,30 @@ https://www.youtube.com/watch?v=w87VGpgd90U
 https://www.youtube.com/watch?v=6IquAgfvYmc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LqIMxdJiztU/maxresdefault.jpg" group-title="台灣",【寰宇全視界】寰宇新聞台小時線上台湾時間配信中
 https://www.youtube.com/watch?v=LqIMxdJiztU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bHeBvFYpfr0/maxresdefault.jpg" group-title="台灣",【udn video】黃國昌出席台灣民眾黨第三屆黨主席選舉政見發表會
+https://www.youtube.com/watch?v=bHeBvFYpfr0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/jY_5VX5utc0/maxresdefault.jpg" group-title="台灣",【udn video】盧秀燕市長卸任前參加行政院會表達道謝與道別行政院會後記者會
+https://www.youtube.com/watch?v=jY_5VX5utc0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fLu7zAiwGJU/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】立法院司法及法制委員會全體委員會議詐欺及毒品販運嫌疑人監控專題報告
 https://www.youtube.com/watch?v=fLu7zAiwGJU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cPF71zkfr_M/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】立法院教文委員會全體委員會議審年總預算文化部預算案
 https://www.youtube.com/watch?v=cPF71zkfr_M
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/i-ZRJRJfzEk/maxresdefault.jpg" group-title="台灣",【CNEWS匯流新聞網】立法院財政委員會全體委員會議召開國安基金管理條例公聽會
-https://www.youtube.com/watch?v=i-ZRJRJfzEk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Bhp_V7H5QoY/maxresdefault.jpg" group-title="台灣",【新唐人亞太電視台】新唐人小時
 https://www.youtube.com/watch?v=Bhp_V7H5QoY
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ra6Sme7-ILA/maxresdefault.jpg" group-title="台灣",【原視新聞網 TITV News】原民健康政策掀討論朝野籲兼顧第一線需求原住民族電視台
+https://www.youtube.com/watch?v=ra6Sme7-ILA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cjv4Vvy77HY/maxresdefault.jpg" group-title="台灣",【飛碟聯播網】飛碟午餐董智森時間
 https://www.youtube.com/watch?v=cjv4Vvy77HY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TZz5_-8CMoY/maxresdefault.jpg" group-title="台灣",【三大一台】三大有線電視公司
 https://www.youtube.com/watch?v=TZz5_-8CMoY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KIXmVDFQAVI/maxresdefault.jpg" group-title="台灣",【中天財經頻道】國安基金擴增至兆或兆元立法院公聽會最新財政委員會中天新聞
-https://www.youtube.com/watch?v=KIXmVDFQAVI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1I2iq41Akmo/maxresdefault.jpg" group-title="台灣",【東森財經股市】東森財經新聞小時線上台湾金融
 https://www.youtube.com/watch?v=1I2iq41Akmo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AEBeWMM1atA/maxresdefault.jpg" group-title="台灣",【東森財經股市】小時台湾金融時間放送
 https://www.youtube.com/watch?v=AEBeWMM1atA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yAUQQ0DhPxI/maxresdefault.jpg" group-title="台灣",【寰宇財經新聞】寰宇新聞財經台小時線上台湾時間配信中
 https://www.youtube.com/watch?v=yAUQQ0DhPxI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9lAMRS51Hxc/maxresdefault.jpg" group-title="台灣",【非凡電視】國民年金社福津貼行政院會後記者會
+https://www.youtube.com/watch?v=9lAMRS51Hxc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eA6Aczd3FZM/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡財經節目新聞小時台股盤中即時分析股市現場全球財經世界報導
 https://www.youtube.com/watch?v=eA6Aczd3FZM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xLqt2p6Dowo/maxresdefault.jpg" group-title="台灣",【非凡商業台】非凡財經節目新聞小時台股盤中即時分析股市現場全球財經世界報導
@@ -128,16 +148,16 @@ https://www.youtube.com/watch?v=KB_unQmF_YI
 https://www.youtube.com/watch?v=E-o2F-45izE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qXlJxKm7-ws/maxresdefault.jpg" group-title="台灣",【AI主播倪珍Nikki 播新聞】小時台湾時間配信中
 https://www.youtube.com/watch?v=qXlJxKm7-ws
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/8eY9iHyeZ2M/maxresdefault.jpg" group-title="台灣",【POP Radio聯播網】搶先爆羅旺哲專訪台北市議員李明賢
-https://www.youtube.com/watch?v=8eY9iHyeZ2M
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ALFwOsl-F_g/maxresdefault.jpg" group-title="台灣",【POP Radio聯播網】搶先爆黃介正專訪台灣大學政治系教授徐斯勤
+https://www.youtube.com/watch?v=ALFwOsl-F_g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fMbq8IaIDxk/maxresdefault.jpg" group-title="台灣",【LIVE NOW】美洲全球新闻热点时事点评深度报道纪录片电视剧等
 https://www.youtube.com/watch?v=fMbq8IaIDxk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X-HTZdV960U/maxresdefault.jpg" group-title="台灣",【LIVE NOW】亞洲全球新闻热点时事点评深度报道纪录片电视剧等
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】習近平圓滿結束出席峰會返北京愛潑斯坦文件法案迎簽署大限特朗普尚未明確表態澤連斯基拒絕赴莫斯科談判小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Imwc3Jtz4Sg/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞時事角度即時新聞港聞兩岸國際資訊
-https://www.youtube.com/watch?v=Imwc3Jtz4Sg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NO-dE1XSN90/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞午間香港新聞即時新聞港聞兩岸國際資訊
+https://www.youtube.com/watch?v=NO-dE1XSN90
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Kih47sYfIPk/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -148,6 +168,8 @@ https://www.youtube.com/watch?v=5H0bJf3gcH8
 https://www.youtube.com/watch?v=ADDSmXoPDY8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9gx5EIyHmsw/maxresdefault.jpg" group-title="綜藝",【綜藝一級棒】小時歡樂不停播讓一級棒陪伴你的每時每刻
 https://www.youtube.com/watch?v=9gx5EIyHmsw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/x8NLb7dth7o/maxresdefault.jpg" group-title="綜藝",【小姐不熙娣】余祥銓貼精靈耳小讚變精緻小臉偷留前任衣物被柔柔當場抓包好尷尬囤物癖褲子穿鬆不丟遭虧哈孝遠在穿
+https://www.youtube.com/watch?v=x8NLb7dth7o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/H7HIw9E6AHI/maxresdefault.jpg" group-title="綜藝",【民視 超級冰冰Show】馬拉松大咖雲集金曲不斷
 https://www.youtube.com/watch?v=H7HIw9E6AHI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xQwzLc7hWOI/maxresdefault.jpg" group-title="綜藝",【民視綜藝娛樂 Formosa TV Entertainments】綜藝大集合線上胡瓜阿翔經典外景綜藝
@@ -174,10 +196,10 @@ https://www.youtube.com/watch?v=UJgN7q6jpns
 https://www.youtube.com/watch?v=v8MUGB4vst8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cimbpAZUjzw/maxresdefault.jpg" group-title="綜藝",【東森綜合台】頻道小時台湾番組時間放送
 https://www.youtube.com/watch?v=cimbpAZUjzw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/J6lKfSUBAuc/maxresdefault.jpg" group-title="綜藝",【中天娛樂頻道】温嵐睽違年出新輯滿血回歸戰歌壇中天娛樂
+https://www.youtube.com/watch?v=J6lKfSUBAuc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5sFglcMEm7I/maxresdefault.jpg" group-title="綜藝",【57怪奇物語】怪奇物語頻道小時線上精選合集
 https://www.youtube.com/watch?v=5sFglcMEm7I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Fv-b6_VMIxw/maxresdefault.jpg" group-title="綜藝",【TVBS娛樂頭條】洛杉磯首映紅毯訪問即時翻譯原音呈現
-https://www.youtube.com/watch?v=Fv-b6_VMIxw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/N-l4LI3ar84/maxresdefault.jpg" group-title="綜藝",【明星下班路】大小愛吃經典馬拉松明星下廚爆笑訪談重溫台灣綜藝黃金年代
 https://www.youtube.com/watch?v=N-l4LI3ar84
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xyCB4q1wM_o/maxresdefault.jpg" group-title="綜藝",【非凡大探索】台北美食篇不間斷
@@ -190,6 +212,10 @@ https://www.youtube.com/watch?v=yInGNjLYFjI
 https://www.youtube.com/watch?v=HpcpD9-s2iM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/FmNEEe7pSOE/maxresdefault.jpg" group-title="綜藝",【Lemon Films】Asian Foods 24/
 https://www.youtube.com/watch?v=FmNEEe7pSOE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5fC6ZvXmxwE/maxresdefault.jpg" group-title="綜藝",【浙江衛視】为热爱开跑赢跨年大礼包加入频道会员观看会员即可自动解锁第二关参与资格奔跑吧奔跑吧大湾区篇
+https://www.youtube.com/watch?v=5fC6ZvXmxwE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/yR7AVGa_HXQ/maxresdefault.jpg" group-title="綜藝",【緯來新聞網】緯來新聞準時上桌最新娛樂熱搜一網打盡
+https://www.youtube.com/watch?v=yR7AVGa_HXQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bO61Xk0eSD8/maxresdefault.jpg" group-title="綜藝",【灿星官方频道】ЛЮБОВЬ ВОПРЕКИ
 https://www.youtube.com/watch?v=bO61Xk0eSD8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-rleEnGt__s/maxresdefault.jpg" group-title="綜藝",【KBS WORLD TV】Vibing with K-P
@@ -432,8 +458,10 @@ https://www.youtube.com/watch?v=dt6dEz1rDzo
 https://www.youtube.com/watch?v=s1Ylmj87gXY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3Y7jLCi8z20/maxresdefault.jpg" group-title="體育",【緯來體育台】NBA Podcast 洛杉磯湖人vs明尼蘇達灰狼
 https://www.youtube.com/watch?v=3Y7jLCi8z20
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xZU6HAUi2e8/maxresdefault.jpg" group-title="體育",【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G34 大邱vs高雄市 新北市三重棒球場
-https://www.youtube.com/watch?v=xZU6HAUi2e8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/unV8o7F56BU/maxresdefault.jpg" group-title="體育",【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G36 臺東縣vs嘉義縣 新北市三重棒球場
+https://www.youtube.com/watch?v=unV8o7F56BU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ff7Bow4NExE/maxresdefault.jpg" group-title="體育",【getwin_sport】2026新北富邦國際城市U18棒球邀請賽 G37 花蓮縣vs彰化縣 新北市新莊棒球場
+https://www.youtube.com/watch?v=ff7Bow4NExE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6yFUjOCEx1o/maxresdefault.jpg" group-title="體育",【getwin_sport】115學年度高中籃球甲級聯賽 男生組預賽 北市成功vs南山高中 新竹縣立體育館
 https://www.youtube.com/watch?v=6yFUjOCEx1o
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/9Wcsw_pApbI/maxresdefault.jpg" group-title="體育",【緯來體育台】學年度高級中等學校籃球甲級聯賽男子組複賽第四天賽程
@@ -536,22 +564,24 @@ https://www.youtube.com/watch?v=3MOrgUjiigE
 https://www.youtube.com/watch?v=4xKQcLax56Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-RogqxfnBdg/maxresdefault.jpg" group-title="音樂",【KING AMUSEMENT CREATIVE】時間日
 https://www.youtube.com/watch?v=-RogqxfnBdg
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mKmoahdqY1Y/maxresdefault.jpg" group-title="國際",【ANNnewsCH】私的訓練陸自隊員死亡事件傷害容疑現役隊員人逮捕小泉大臣最大危機感持受止朝
+https://www.youtube.com/watch?v=mKmoahdqY1Y
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/oBDv0Z5w0Vw/maxresdefault.jpg" group-title="國際",【ANNnewsCH】昼最新情報厳選届朝
 https://www.youtube.com/watch?v=oBDv0Z5w0Vw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u354SiM4aY0/maxresdefault.jpg" group-title="國際",【ANNnewsCH】私的訓練陸自尉死亡隊員人逮捕傷害疑小泉防衛大臣答弁参議院外交防衛委員会朝
 https://www.youtube.com/watch?v=u354SiM4aY0
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/exN-Cb2LUxM/maxresdefault.jpg" group-title="國際",【ANNnewsCH】私的訓練陸自尉死亡隊員人逮捕傷害疑朝
-https://www.youtube.com/watch?v=exN-Cb2LUxM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ompAEs3liOQ/maxresdefault.jpg" group-title="國際",【ANNnewsCH】癒熱帯群夜川響昆虫声川朝
 https://www.youtube.com/watch?v=ompAEs3liOQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qmI4q1RhNMI/maxresdefault.jpg" group-title="國際",【ANNnewsCH】金銭要求新事実訓練口外隊員数百万円朝
-https://www.youtube.com/watch?v=qmI4q1RhNMI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Pmdk2kHf-l8/maxresdefault.jpg" group-title="國際",【ANNnewsCH】羽田空港第時間配信中朝
 https://www.youtube.com/watch?v=Pmdk2kHf-l8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5B4LmH4JbnY/maxresdefault.jpg" group-title="國際",【ANNnewsCH】渋谷交差点朝
 https://www.youtube.com/watch?v=5B4LmH4JbnY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/coYw-eVU0Ks/maxresdefault.jpg" group-title="國際",【ANNnewsCH】日本最新時間配信朝
 https://www.youtube.com/watch?v=coYw-eVU0Ks
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2SoHSuQj6RI/maxresdefault.jpg" group-title="國際",【日テレNEWS】台湾問題話合大統領習主席安全対策議論米中首脳会談国際日
+https://www.youtube.com/watch?v=2SoHSuQj6RI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dnfIBvBQjXg/maxresdefault.jpg" group-title="國際",【日テレNEWS】小泉防衛相格闘訓練等行参加回報告受最大危機感持受私的訓練死亡野党追及続政治日
+https://www.youtube.com/watch?v=dnfIBvBQjXg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2Z40NLJHXPc/maxresdefault.jpg" group-title="國際",【日テレNEWS】現役自衛官傷害容疑人逮捕使用小泉防衛相最大危機感持受党追及続日
 https://www.youtube.com/watch?v=2Z40NLJHXPc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QkZaGSPqNIs/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新生活情報月日日
@@ -562,10 +592,6 @@ https://www.youtube.com/watch?v=AJ_B2IL09RQ
 https://www.youtube.com/watch?v=3A0E6dlnQLk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Xhyz5Q6WSpE/maxresdefault.jpg" group-title="國際",【日テレNEWS】陸自私的訓練質疑参議院外交防衛委員会政治年月日午前日
 https://www.youtube.com/watch?v=Xhyz5Q6WSpE
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uzKGRdTZCCY/maxresdefault.jpg" group-title="國際",【日テレNEWS】立憲羽田次郎議員人離党届小沢氏新党参加政治日
-https://www.youtube.com/watch?v=uzKGRdTZCCY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-P3SUfSXlFY/maxresdefault.jpg" group-title="國際",【日テレNEWS】米中首脳会談中国政府台湾議論独立勢力強烈一撃中国共産党系環球時報指摘国際日
-https://www.youtube.com/watch?v=-P3SUfSXlFY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2PIdi3Xa7TY/maxresdefault.jpg" group-title="國際",【日テレNEWS】羽田空港日
 https://www.youtube.com/watch?v=2PIdi3Xa7TY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/t9kwjZBLI-A/maxresdefault.jpg" group-title="國際",【日テレNEWS】最新配信中日
@@ -586,8 +612,6 @@ https://www.youtube.com/watch?v=IimtbuqYIE8
 https://www.youtube.com/watch?v=cm9yg582iO8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/NFRM1grCNW4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】昼最新情報月日
 https://www.youtube.com/watch?v=NFRM1grCNW4
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TBOHr-70884/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】参議院外交防衛委員会私的訓練男性隊員死亡事件追及小泉防衛大臣出席年月日午前時
-https://www.youtube.com/watch?v=TBOHr-70884
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hiq8wvRSrec/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】羽田空港第現在様子
 https://www.youtube.com/watch?v=hiq8wvRSrec
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/u7kCTaCX_J4/maxresdefault.jpg" group-title="國際",【TBS NEWS DIG Powered by JNN】新宿駅前現在様子
@@ -602,14 +626,10 @@ https://www.youtube.com/watch?v=v4CvCXHGEpk
 https://www.youtube.com/watch?v=nRVwIvvMgpo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XGQ1oGkVQ_M/maxresdefault.jpg" group-title="國際",【YTN】"최상급 표현조차 부족할 기
 https://www.youtube.com/watch?v=XGQ1oGkVQ_M
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2iDL4jrTcbw/maxresdefault.jpg" group-title="國際",【YTN】시진핑에 그토록 공들였건만.
-https://www.youtube.com/watch?v=2iDL4jrTcbw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PaAi3mMx2rE/maxresdefault.jpg" group-title="國際",【YTN】한미 국방 "전작권 전환 목
 https://www.youtube.com/watch?v=PaAi3mMx2rE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/q1jLuoBeTqU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】임웅순 신임 외교장관 한미
-https://www.youtube.com/watch?v=q1jLuoBeTqU
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mlzD2uWXtzE/maxresdefault.jpg" group-title="國際",【연합뉴스TV】면직 첫날부터 법적 대응…박
 https://www.youtube.com/watch?v=mlzD2uWXtzE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/CGGxIBrrcEo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"자 이제 롱패딩 꺼내세요
@@ -622,18 +642,12 @@ https://www.youtube.com/watch?v=UGLtQHx0x5I
 https://www.youtube.com/watch?v=0twKbmKHFgY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Nf0Pn97QeFY/maxresdefault.jpg" group-title="國際",【JTBC News】전광훈 ‘선거법 위반’ 1심
-https://www.youtube.com/watch?v=Nf0Pn97QeFY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pQGnx3P5QYo/maxresdefault.jpg" group-title="國際",【JTBC News】이종석 전 헌재소장 "조희대
-https://www.youtube.com/watch?v=pQGnx3P5QYo
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BJZE084tsGM/maxresdefault.jpg" group-title="國際",【JTBC News】임웅순 외교부 장관 출국..
-https://www.youtube.com/watch?v=BJZE084tsGM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Nv8zhD4GBck/maxresdefault.jpg" group-title="國際",【JTBC News】루브르 다음으로 붐볐다…국중
-https://www.youtube.com/watch?v=Nv8zhD4GBck
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/bZ8ZzxxHcE0/maxresdefault.jpg" group-title="國際",【JTBC News】국회 '대법원장 탄핵소추단'
+https://www.youtube.com/watch?v=bZ8ZzxxHcE0
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cMdgS8_5zDs/maxresdefault.jpg" group-title="國際",【JTBC News】통합 대한항공 출범 기념식
+https://www.youtube.com/watch?v=cMdgS8_5zDs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BjtWMM32m9I/maxresdefault.jpg" group-title="國際",【JTBC News】미국의 삼성 지분 요구?..
 https://www.youtube.com/watch?v=BjtWMM32m9I
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/nBKgEW1zY_U/maxresdefault.jpg" group-title="國際",【JTBC News】정청래 "탄핵으로 당 분위기
-https://www.youtube.com/watch?v=nBKgEW1zY_U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ASicqnup8pY/maxresdefault.jpg" group-title="國際",【JTBC News】‘윤석열 체포방해’ 국힘 첫
 https://www.youtube.com/watch?v=ASicqnup8pY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QjnNXqljjtI/maxresdefault.jpg" group-title="國際",【JTBC News】한준호 행안부 장관 취임식
@@ -648,6 +662,8 @@ https://www.youtube.com/watch?v=9Uq4FCSwYQE
 https://www.youtube.com/watch?v=-Bk_tdwVDPQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/X0BOVVeUKDw/maxresdefault.jpg" group-title="政論",【94要客訴】政論24小時不斷電
 https://www.youtube.com/watch?v=X0BOVVeUKDw
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cyNOFhg9FOk/maxresdefault.jpg" group-title="政論",【台灣ON AIR】午間新聞汪志冰涉詐助理費萬長達年律師揭羈押關鍵檢方連過關
+https://www.youtube.com/watch?v=cyNOFhg9FOk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fcQaVYcWZFw/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】輝達億晶片遭竊尋獲加州警攔截逮兩嫌輝達晶片疑流大陸華倫促查台韓等十國俄烏難停火因雙普交情好川普若沒我早世界大戰世界新聞
 https://www.youtube.com/watch?v=fcQaVYcWZFw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eEvMO8zGIeI/maxresdefault.jpg" group-title="政論",【TVBS 優選頻道】強檔優選節目小時不斷線時間連続配信中新聞大白話少康戰情室新聞
@@ -656,30 +672,28 @@ https://www.youtube.com/watch?v=eEvMO8zGIeI
 https://www.youtube.com/watch?v=HiI-7_jeKxo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xvbDsoLcMIc/maxresdefault.jpg" group-title="政論",【民視讚夯】最夯政論專業理財深入報導小時不停歇民視正夯
 https://www.youtube.com/watch?v=xvbDsoLcMIc
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/apaRFCxOobw/maxresdefault.jpg" group-title="政論",【新台派上線】午間新聞卸任前夕專程北上出席行政院會盧秀燕曝向中央部會道謝跟道別
+https://www.youtube.com/watch?v=apaRFCxOobw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Z1WiDgQQxfM/maxresdefault.jpg" group-title="政論",【94要客訴】民眾黨發函北大查沈伯洋陳智菡護航喊合理遭網灌爆沈伯洋最新回應三立新聞網
 https://www.youtube.com/watch?v=Z1WiDgQQxfM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-NoxrzAXD30/maxresdefault.jpg" group-title="政論",【94要客訴】何時表態選總統盧秀燕見完鄭麗文北上赴行政院會三立新聞網
-https://www.youtube.com/watch?v=-NoxrzAXD30
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/XYSkOnlFads/maxresdefault.jpg" group-title="政論",【94要客訴】三立新聞海外版三立新聞網
 https://www.youtube.com/watch?v=XYSkOnlFads
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/w_dqgeGTlpw/maxresdefault.jpg" group-title="政論",【94要客訴】時間地震速報監視網三立新聞網
 https://www.youtube.com/watch?v=w_dqgeGTlpw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KUv6poLq4aM/maxresdefault.jpg" group-title="政論",【94要客訴】全台風雨雷達即時連線全天候防災監測台湾台風接近中気象三立新聞網
 https://www.youtube.com/watch?v=KUv6poLq4aM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PqAylKcUbYc/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】搭配葉林傳選北市正副議長陳炳甫受訪最新
-https://www.youtube.com/watch?v=PqAylKcUbYc
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xe9hrpwKcA8/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】洪孟楷徐巧芯記者會籲鄭麗文月中旬前完成總統提名
-https://www.youtube.com/watch?v=xe9hrpwKcA8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/WCfSYdlTb_8/maxresdefault.jpg" group-title="政論",【大新聞大爆卦】詐欺及毒品販運嫌疑人強制處分機制檢討鄭銘謙專報備詢司法委員會中天新聞
 https://www.youtube.com/watch?v=WCfSYdlTb_8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Jc7q3zFK4Rs/maxresdefault.jpg" group-title="政論",【中時新聞網】海南自由貿易港封關一年專場新聞發布會
-https://www.youtube.com/watch?v=Jc7q3zFK4Rs
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/AGQgYDHRRVc/maxresdefault.jpg" group-title="政論",【中天深喉嚨】洪孟楷徐巧芯記者會籲鄭麗文月中旬前完成總統提名中天電視
-https://www.youtube.com/watch?v=AGQgYDHRRVc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/qUGe0JpXdgE/maxresdefault.jpg" group-title="政論",【中天深喉嚨】卸任倒數不到天盧秀燕赴行政院會道別和道謝中天新聞
 https://www.youtube.com/watch?v=qUGe0JpXdgE
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/eKxYGG7CT6g/maxresdefault.jpg" group-title="政論",【前進新台灣】午間新聞鄭盧會談了什麼盧秀燕稱聚焦項議題未討論總統大選
+https://www.youtube.com/watch?v=eKxYGG7CT6g
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5G7sRXDvhYY/maxresdefault.jpg" group-title="政論",【哏傳媒】盧秀燕宣佈參選的最佳時間點每週四中午十二點
+https://www.youtube.com/watch?v=5G7sRXDvhYY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/KM44i_XzpN8/maxresdefault.jpg" group-title="政論",【哏傳媒】小時不斷電為您呈現藍營內亂民調墊底放話鬥爭鄭麗文郭正亮頻道
 https://www.youtube.com/watch?v=KM44i_XzpN8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/2P6-qaKxf20/maxresdefault.jpg" group-title="政論",【57爆新聞】東森午安新聞冷空氣低溫再下修首波不排除挑戰強冷氣團贓車藏億輝達晶片盧特尼克今赴國會拷問夫帶妻吃薑母鴨遭煞埋伏騎樓砍雙腳
+https://www.youtube.com/watch?v=2P6-qaKxf20
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Cb5MRzy0aiQ/maxresdefault.jpg" group-title="政論",【少康戰情室】政經說政論小時互動跌跌不休台股開盤不到半小時摜破台積電美國版圖擴大億設奈米新廠新聞大白話國民大會國民開小會
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/PPKSxd9ncGU/maxresdefault.jpg" group-title="政論",【品觀點】立法院司法及法制委員會全體委員會議詐欺及毒品販運嫌疑人監控專題報告
@@ -688,6 +702,8 @@ https://www.youtube.com/watch?v=PPKSxd9ncGU
 https://www.youtube.com/watch?v=VbAKghTTtQE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1pR-yekmPuM/maxresdefault.jpg" group-title="政論",【品觀點】立法院財政委員會全體委員會議召開國安基金管理條例公聽會
 https://www.youtube.com/watch?v=1pR-yekmPuM
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Et_oFOIZUxM/maxresdefault.jpg" group-title="政論",【觀點】川普吹美積電台灣加速掏空
+https://www.youtube.com/watch?v=Et_oFOIZUxM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=3RRR02WOoSY
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/deNlF6_mID0/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
@@ -774,8 +790,6 @@ https://www.youtube.com/watch?v=17yt6cuVeOU
 https://www.youtube.com/watch?v=KSOh9QQ3dS0
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vh235SPjfJw/maxresdefault.jpg" group-title="教育",【ABC Learning English】24 Hours Englis
 https://www.youtube.com/watch?v=vh235SPjfJw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/xXEkro9BPHc/maxresdefault.jpg" group-title="教育",【學習日文】How to Talk Abo
-https://www.youtube.com/watch?v=xXEkro9BPHc
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/215ahZ_0rTg/maxresdefault.jpg" group-title="風景",【台北】貓空指南宮猫空指南宮
 https://www.youtube.com/watch?v=215ahZ_0rTg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/34h_Cy_n0Ok/maxresdefault.jpg" group-title="風景",【台北】Jiantanshan Wei

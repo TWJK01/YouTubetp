@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-18 21:28:29
+# Last Update: 2026-12-18 22:29:46
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -30,9 +30,9 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映法華經序中文版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映生活地球村
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映在台灣站起分版
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映行動現場
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -92,6 +92,8 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】特朗普冀原油出口中國煉製中方回應菲前副總統莎拉接受彈劾裁決稱未向政客低頭美軍擬用特種部隊換掉古巴高層小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cVFtrPUAH7Q/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞晨早新聞報道即時新聞港聞兩岸國際資訊
+https://www.youtube.com/watch?v=cVFtrPUAH7Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n8KgNwOdciM/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -372,8 +374,6 @@ https://www.youtube.com/watch?v=6TwdCLMJwZk
 https://www.youtube.com/watch?v=tR6s4tM-U8w
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5N1HtUUTHnk/maxresdefault.jpg" group-title="少兒",【朱妮托尼 动画儿歌】我的各种小心情了解我的小情绪儿歌兒歌童謠卡通動畫朱妮托尼童話故事
 https://www.youtube.com/watch?v=5N1HtUUTHnk
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/g5vYCrduATs/maxresdefault.jpg" group-title="少兒",【Lv 99 Animation Club】🐛🔥Han Li—Golden
-https://www.youtube.com/watch?v=g5vYCrduATs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LjRM-os0fk8/maxresdefault.jpg" group-title="少兒",【嗶哩嗶哩動畫Anime Made By Bilibili】第一序列第二季即将开播快来重温之前剧情再启废土世界征途
 https://www.youtube.com/watch?v=LjRM-os0fk8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/plafD4-z-DE/maxresdefault.jpg" group-title="少兒",【Disney Channel】🔴 LIVE 24/7! Go
@@ -546,28 +546,26 @@ https://www.youtube.com/watch?v=Nri5d_-JuAk
 https://www.youtube.com/watch?v=MoeKRD1nKDw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LAh4rVOubKo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "김정은과 내년에 만
+https://www.youtube.com/watch?v=LAh4rVOubKo
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/73dhQuO0Eu8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령 트럼프 별장서
+https://www.youtube.com/watch?v=73dhQuO0Eu8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/G2DwVfi2RF4/maxresdefault.jpg" group-title="國際",【연합뉴스TV】북서쪽 찬공기가 '쑤욱'…전
 https://www.youtube.com/watch?v=G2DwVfi2RF4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ww_5gMIjngM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령 트럼프와 회담…
 https://www.youtube.com/watch?v=ww_5gMIjngM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ZpI48Ka5QYM/maxresdefault.jpg" group-title="國際",【연합뉴스TV】'20㎝' 돌아온 폭설에 칼
 https://www.youtube.com/watch?v=ZpI48Ka5QYM
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/fxbPAsomhbg/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령 트럼프 안방 입
-https://www.youtube.com/watch?v=fxbPAsomhbg
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/mUBojG0x7No/maxresdefault.jpg" group-title="國際",【연합뉴스TV】"하루 만에 유조선 8척 피
 https://www.youtube.com/watch?v=mUBojG0x7No
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/6QZ_qc75ihU/maxresdefault.jpg" group-title="國際",【연합뉴스TV】24시간 현장을 전합니다 /
 https://www.youtube.com/watch?v=6QZ_qc75ihU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Gr-2LDX1Crw/maxresdefault.jpg" group-title="國際",【JTBC News】한·미 정상회담 / JTBC
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Gr-2LDX1Crw/maxresdefault.jpg" group-title="國際",【JTBC News】한·미 정상회담 시작...이
 https://www.youtube.com/watch?v=Gr-2LDX1Crw
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-IbKL4AfJYw/maxresdefault.jpg" group-title="國際",【JTBC News】한·미 정상회담
-https://www.youtube.com/watch?v=-IbKL4AfJYw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/kFtXIaPsRNk/maxresdefault.jpg" group-title="國際",【JTBC News】수사 중 인감도장 또 위조…
 https://www.youtube.com/watch?v=kFtXIaPsRNk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/OSOgHyQwqX8/maxresdefault.jpg" group-title="國際",【JTBC News】민주당 향해 "배후가 궁금하
 https://www.youtube.com/watch?v=OSOgHyQwqX8
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rmKRK1XrQ9E/maxresdefault.jpg" group-title="國際",【Arirang TV】ROK-US SUMMIT |
-https://www.youtube.com/watch?v=rmKRK1XrQ9E
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hvVlyZ5GiE8/maxresdefault.jpg" group-title="國際",【Arirang TV】Live from KOREA
 https://www.youtube.com/watch?v=hvVlyZ5GiE8
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/-PWMxjBgr0k/maxresdefault.jpg" group-title="國際",【CNA】CNA 24/7 LIVE:

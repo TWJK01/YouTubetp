@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Update: 2026-12-18 22:45:53
+# Last Update: 2026-12-18 23:32:50
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uDqQo8a7Xmk/maxresdefault.jpg" group-title="台灣",【TTV LIVE 台視直播】台視
 https://www.youtube.com/watch?v=uDqQo8a7Xmk&rco=1&ab_channel=TTVLIVE%E5%8F%B0%E8%A6%96%E7%9B%B4%E6%92%AD
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/wAUx3pywTt8/maxresdefault.jpg" group-title="台灣",【非凡電視】非凡電視直播
@@ -30,9 +30,9 @@ https://www.youtube.com/watch?v=wM0g8EoUZ_E
 https://www.youtube.com/watch?v=ylYJSBUgaMA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hg4nYb3jE9A/maxresdefault.jpg" group-title="台灣",【公視新聞網】公視新聞小時線上台湾最新時間配信中
 https://www.youtube.com/watch?v=hg4nYb3jE9A
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映生活地球村
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/pM-1ytfQhos/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛一臺全球現正播映大愛早安新聞
 https://www.youtube.com/watch?v=pM-1ytfQhos
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映行動現場
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/QDxRJP-wfeI/maxresdefault.jpg" group-title="台灣",【大愛電視】大愛二臺全球現正播映證嚴上人說故事
 https://www.youtube.com/watch?v=QDxRJP-wfeI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/5n0y6b0Q25o/maxresdefault.jpg" group-title="台灣",【鏡新聞】線上看小時新聞台湾時間放送
 https://www.youtube.com/watch?v=5n0y6b0Q25o
@@ -48,6 +48,8 @@ https://www.youtube.com/watch?v=0pSsOaSxWhE
 https://www.youtube.com/watch?v=yeYC0mbSIOo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/hGJkDZDchYI/maxresdefault.jpg" group-title="台灣",【三立LIVE新聞】三立新聞海外版放送
 https://www.youtube.com/watch?v=hGJkDZDchYI
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Vym4KXqjiiM/maxresdefault.jpg" group-title="台灣",【中天新聞CtiNews】台南雙警案凶手逃死網怒改判理由昔鑑定醫師這麼說普發一萬春節前有望入帳日本敲定新版安保文書孫怡琳賴麗櫻報新聞中天新聞
+https://www.youtube.com/watch?v=Vym4KXqjiiM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/MZhMxKNtOnA/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】主播攝影棚楚門秀會員專屬視角中天電視
 https://www.youtube.com/watch?v=MZhMxKNtOnA
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/vr3XyVCR4T0/maxresdefault.jpg" group-title="台灣",【中天電視CtiTv】中天新聞小時新聞台湾放送中天電視
@@ -92,8 +94,6 @@ https://www.youtube.com/watch?v=fMbq8IaIDxk
 https://www.youtube.com/watch?v=X-HTZdV960U
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Ry--eMIjYLQ/maxresdefault.jpg" group-title="台灣",【鳳凰衛視PhoenixTV】特朗普冀原油出口中國煉製中方回應菲前副總統莎拉接受彈劾裁決稱未向政客低頭美軍擬用特種部隊換掉古巴高層小时间鳳凰衛視
 https://www.youtube.com/watch?v=Ry--eMIjYLQ
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/cVFtrPUAH7Q/maxresdefault.jpg" group-title="台灣",【HOY 資訊台 × 有線新聞】有線新聞晨早新聞報道即時新聞港聞兩岸國際資訊
-https://www.youtube.com/watch?v=cVFtrPUAH7Q
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/Q0jusAya5s4/maxresdefault.jpg" group-title="綜藝",【台灣大搜索】社會Z檔案
 https://www.youtube.com/watch?v=Q0jusAya5s4
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/n8KgNwOdciM/maxresdefault.jpg" group-title="綜藝",【公視主題之夜SHOW】24H線上聊天室
@@ -260,6 +260,8 @@ https://www.youtube.com/watch?v=RdXlNJ2Y8Q8
 https://www.youtube.com/watch?v=OZsZJRRkr8g
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1ErR9tMU9b8/maxresdefault.jpg" group-title="影劇",【GTV DRAMA English】惡作劇之吻馬拉松
 https://www.youtube.com/watch?v=1ErR9tMU9b8
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/rQf4qDazSHs/maxresdefault.jpg" group-title="影劇",【精选大剧】代号九哥张嘉益谍战最狠潜伏者代号九哥一张面具骗了所有人张嘉益
+https://www.youtube.com/watch?v=rQf4qDazSHs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/0qRmNE-WWHo/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】独播高清无静音版经典古装悬疑高分神剧原汁原味的大唐神探传奇梁冠华张子健钱雁秋黄金三角重聚熟悉的配方不可复制的经典狄仁杰智破奇案新增恋爱线
 https://www.youtube.com/watch?v=0qRmNE-WWHo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/uuxP8pEyKDw/maxresdefault.jpg" group-title="影劇",【百纳经典独播剧场】马拉松高清不卡孙红雷和姚晨假扮夫妻演绎一曲险象环生的谍战情缘百纳独播剧场
@@ -546,6 +548,8 @@ https://www.youtube.com/watch?v=Nri5d_-JuAk
 https://www.youtube.com/watch?v=MoeKRD1nKDw
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/aZyD6EPl6KU/maxresdefault.jpg" group-title="國際",【YTN】대한민국 24시간 뉴스채널
 https://www.youtube.com/watch?v=aZyD6EPl6KU
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/zLMjY1R12hQ/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "한국 공짜 군사지
+https://www.youtube.com/watch?v=zLMjY1R12hQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/LAh4rVOubKo/maxresdefault.jpg" group-title="國際",【연합뉴스TV】트럼프 "김정은과 내년에 만
 https://www.youtube.com/watch?v=LAh4rVOubKo
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/73dhQuO0Eu8/maxresdefault.jpg" group-title="國際",【연합뉴스TV】이 대통령 트럼프 별장서
@@ -594,8 +598,8 @@ https://www.youtube.com/watch?v=wyURn90C5Cs
 https://www.youtube.com/watch?v=Cb5MRzy0aiQ
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/3RRR02WOoSY/maxresdefault.jpg" group-title="購物",【海豚多媒體】海豚綜合台線上
 https://www.youtube.com/watch?v=3RRR02WOoSY
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/TYCoFQVrf8o/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
-https://www.youtube.com/watch?v=TYCoFQVrf8o
+#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/1TgfvaYpXDs/maxresdefault.jpg" group-title="購物",【寶島文化台】寶島文化電視台現場
+https://www.youtube.com/watch?v=1TgfvaYpXDs
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/UT3aKhdPlyI/maxresdefault.jpg" group-title="購物",【三聖電視台】三聖台灣民俗布袋戲網路節目
 https://www.youtube.com/watch?v=UT3aKhdPlyI
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/7PKLg3eOMS8/maxresdefault.jpg" group-title="購物",【桐瑛台中電視臺】蓁鑽台中電視臺
@@ -906,8 +910,6 @@ https://www.youtube.com/watch?v=cKOVVyaWh30
 https://www.youtube.com/watch?v=YipsB5Q2qzM
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/_U2XCzxqUHU/maxresdefault.jpg" group-title="風景",【高雄】壽山動物園白犀牛
 https://www.youtube.com/watch?v=_U2XCzxqUHU
-#EXTINF:-1 tvg-logo="https://img.youtube.com/vi/dL1tbIO3Hzk/maxresdefault.jpg" group-title="風景",【高雄】壽山動物園孟加拉虎小紅
-https://www.youtube.com/watch?v=dL1tbIO3Hzk
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/BnPoNatG-HE/maxresdefault.jpg" group-title="風景",【高雄】蓮池潭
 https://www.youtube.com/watch?v=BnPoNatG-HE
 #EXTINF:-1 tvg-logo="https://img.youtube.com/vi/ka7FV0sCvxQ/maxresdefault.jpg" group-title="風景",【高雄】旗津海水浴場
